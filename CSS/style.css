@@ -4,11 +4,7 @@
    Global Stylesheet
 ========================================= */
 
-
-/* =========================================
-   01. ROOT VARIABLES
-========================================= */
-
+/* 01. ROOT VARIABLES */
 :root {
     --midnight: #0B1020;
     --deep-space: #151D35;
@@ -22,15 +18,10 @@
     --font-label: "Space Mono", monospace;
 
     --page-width: 1240px;
-
     --section-space: 120px;
 }
 
-
-/* =========================================
-   02. RESET & BASE
-========================================= */
-
+/* 02. RESET & BASE */
 * {
     margin: 0;
     padding: 0;
@@ -77,21 +68,38 @@ select {
     color: var(--moonlight);
 }
 
+/* 03. ACCESSIBILITY */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 1000;
+    padding: 12px 18px;
+    background: var(--starlight);
+    color: var(--midnight);
+    font-weight: 600;
+}
 
-/* =========================================
-   03. TYPOGRAPHY
-========================================= */
+.skip-link:focus {
+    top: 16px;
+}
 
+:focus-visible {
+    outline: 2px solid var(--starlight);
+    outline-offset: 4px;
+}
+
+/* 04. TYPOGRAPHY */
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
+    color: var(--moonlight);
     font-family: var(--font-heading);
     font-weight: 400;
     line-height: 1.15;
-    color: var(--moonlight);
 }
 
 h1 {
@@ -107,16 +115,16 @@ h3 {
 }
 
 p {
-    color: var(--mist);
     margin-bottom: 1rem;
+    color: var(--mist);
 }
 
 .eyebrow {
+    color: var(--starlight);
     font-family: var(--font-label);
     font-size: 0.7rem;
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: var(--starlight);
 }
 
 .section-title {
@@ -129,28 +137,24 @@ p {
     line-height: 1.9;
 }
 
-
-/* =========================================
-   04. GLOBAL CONTAINER
-========================================= */
-
+/* 05. GLOBAL CONTAINER */
 .container {
     max-width: var(--page-width);
 }
 
-
-/* =========================================
-   05. NAVIGATION
-========================================= */
-
+/* 06. NAVIGATION */
 .site-header {
     position: relative;
     z-index: 100;
     background-color: var(--midnight);
-    border-bottom: 1px solid rgba(232, 234, 242, 0.10);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.1);
 }
 
 .site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
     min-height: 88px;
     padding: 0 5%;
 }
@@ -158,6 +162,7 @@ p {
 .astra-brand {
     display: flex;
     flex-direction: column;
+    flex-shrink: 0;
     color: var(--moonlight);
     font-family: var(--font-heading);
     font-size: 2rem;
@@ -173,45 +178,54 @@ p {
     letter-spacing: 0.12em;
 }
 
+/* Supports both custom and Bootstrap navigation */
+.site-nav .nav-links,
 .site-nav .navbar-nav {
+    display: flex;
+    align-items: center;
     gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
+.site-nav .nav-links a,
 .site-nav .nav-link {
     position: relative;
-    padding: 10px 0 !important;
+    display: inline-block;
+    padding: 10px 0;
     color: var(--mist);
     font-size: 0.82rem;
     letter-spacing: 0.02em;
     transition: color 0.3s ease;
 }
 
+.site-nav .nav-links a:hover,
 .site-nav .nav-link:hover,
-.site-nav .nav-link.active {
+.site-nav .nav-link.active,
+.site-nav .nav-links a[aria-current="page"],
+.site-nav .nav-link[aria-current="page"] {
     color: var(--moonlight);
 }
 
-.site-nav .nav-link.active::after {
-    content: "";
+.site-nav .nav-link.active::after,
+.site-nav .nav-links a[aria-current="page"]::after,
+.site-nav .nav-link[aria-current="page"]::after {
     position: absolute;
+    right: 0;
     bottom: 0;
     left: 0;
-    width: 100%;
     height: 1px;
     background-color: var(--starlight);
+    content: "";
 }
 
-
-/* =========================================
-   06. GENERAL SECTIONS
-========================================= */
-
+/* 07. GENERAL SECTIONS */
 .solar-section,
 .solar-intro,
 .solar-closing {
     position: relative;
-    padding-top: var(--section-space);
-    padding-bottom: var(--section-space);
+    padding-block: var(--section-space);
 }
 
 .solar-section {
@@ -219,17 +233,13 @@ p {
 }
 
 .section-number {
+    color: var(--starlight);
     font-family: var(--font-label);
     font-size: 0.7rem;
     letter-spacing: 0.14em;
-    color: var(--starlight);
 }
 
-
-/* =========================================
-   07. IMAGE STYLES
-========================================= */
-
+/* 08. IMAGE STYLES */
 .image-frame {
     position: relative;
     overflow: hidden;
@@ -251,22 +261,17 @@ p {
     letter-spacing: 0.04em;
 }
 
-
-/* =========================================
-   08. FACT STRIPS
-========================================= */
-
+/* 09. FACT STRIPS */
 .fact-strip {
     display: flex;
     flex-wrap: wrap;
-    border-top: 1px solid rgba(232, 234, 242, 0.14);
-    border-bottom: 1px solid rgba(232, 234, 242, 0.14);
+    border-block: 1px solid rgba(232, 234, 242, 0.14);
 }
 
 .fact-item {
     flex: 1 1 150px;
     padding: 22px 20px;
-    border-right: 1px solid rgba(232, 234, 242, 0.10);
+    border-right: 1px solid rgba(232, 234, 242, 0.1);
 }
 
 .fact-item:last-child {
@@ -289,15 +294,11 @@ p {
     font-size: 1.35rem;
 }
 
-
-/* =========================================
-   09. FOOTER
-========================================= */
-
+/* 10. FOOTER */
 .site-footer {
     padding: 75px 0 25px;
     background-color: #080C18;
-    border-top: 1px solid rgba(232, 234, 242, 0.10);
+    border-top: 1px solid rgba(232, 234, 242, 0.1);
 }
 
 .footer-main {
@@ -323,20 +324,15 @@ p {
     justify-content: space-between;
     gap: 20px;
     padding-top: 20px;
-    border-top: 1px solid rgba(232, 234, 242, 0.10);
+    border-top: 1px solid rgba(232, 234, 242, 0.1);
     color: var(--mist);
     font-family: var(--font-label);
     font-size: 0.62rem;
     letter-spacing: 0.06em;
 }
 
-
-/* =========================================
-   10. RESPONSIVE BASE
-========================================= */
-
+/* 11. RESPONSIVE BASE */
 @media (max-width: 991px) {
-
     :root {
         --section-space: 85px;
     }
@@ -345,14 +341,13 @@ p {
         padding: 15px 4%;
     }
 
+    .site-nav .nav-links,
     .site-nav .navbar-nav {
         gap: 18px;
     }
-
 }
 
 @media (max-width: 767px) {
-
     :root {
         --section-space: 65px;
     }
@@ -367,6 +362,7 @@ p {
         gap: 15px;
     }
 
+    .site-nav .nav-links,
     .site-nav .navbar-nav {
         width: 100%;
         flex-direction: row;
@@ -374,13 +370,14 @@ p {
         gap: 8px 20px;
     }
 
+    .site-nav .nav-links a,
     .site-nav .nav-link {
         font-size: 0.75rem;
     }
 
     .fact-item {
         flex-basis: 50%;
-        border-bottom: 1px solid rgba(232, 234, 242, 0.10);
+        border-bottom: 1px solid rgba(232, 234, 242, 0.1);
     }
 
     .fact-item:nth-child(2n) {
@@ -391,7 +388,21 @@ p {
         flex-direction: column;
         gap: 8px;
     }
+}
 
+/* 12. REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }
 
 /* =========================================
@@ -461,7 +472,6 @@ p {
     line-height: 1.6;
     color: var(--moonlight);
 }
-
 
 /* =========================================
    INTRODUCTION — RESPONSIVE
@@ -595,7 +605,6 @@ p {
 .sun-activity-content p + p {
     margin-top: 20px;
 }
-
 
 /* =========================================
    THE SUN — RESPONSIVE
@@ -756,7 +765,6 @@ p {
     color: var(--moonlight);
 }
 
-
 /* =========================================
    INNER PLANETS — RESPONSIVE
 ========================================= */
@@ -915,7 +923,6 @@ p {
 .ice-giant .planet-facts {
     margin-top: 25px;
 }
-
 
 /* =========================================
    OUTER PLANETS — RESPONSIVE
