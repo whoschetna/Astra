@@ -1,0 +1,15 @@
+Image Title: Jupiter, Voyager Program
+NASA Image ID: PIA00343
+
+Image Credit: NASA/JPL/USGS
+
+Original Source:
+https://images.nasa.gov/details/PIA00343
+
+Description:
+A processed colour image of Jupiter,
+produced by the USGS in 1990 using
+Voyager spacecraft imagery captured in 1979.
+
+Mission: Voyager
+Image Type: Processed spacecraft image

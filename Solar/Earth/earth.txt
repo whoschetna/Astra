@@ -1,0 +1,17 @@
+Image Title: Earth by Suomi NPP
+NASA Image ID: PIA18033
+
+Image Credit:
+NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring
+
+Original Source:
+https://images.nasa.gov/details/PIA18033
+
+Description:
+A Blue Marble composite of Earth created
+using observations from the VIIRS instrument
+aboard the Suomi NPP satellite.
+
+Satellite: Suomi NPP
+Instrument: VIIRS
+Image Type: Satellite image composite

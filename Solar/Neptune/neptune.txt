@@ -1,0 +1,15 @@
+Image Title: Neptune Full Disk
+NASA Image ID: PIA00046
+
+Image Credit: NASA/JPL
+
+Original Source:
+https://images.nasa.gov/details/PIA00046
+
+Description:
+A full-disk image of Neptune captured
+by NASA's Voyager 2 spacecraft in 1989.
+
+Mission: Voyager
+Spacecraft: Voyager 2
+Image Type: Spacecraft photograph

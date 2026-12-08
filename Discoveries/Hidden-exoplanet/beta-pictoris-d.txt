@@ -1,0 +1,28 @@
+Image Title: Beta Pictoris System (Artist's Concept)
+
+Object Name: Beta Pictoris d
+Host Star: Beta Pictoris
+Object Type: Exoplanet
+System Location: Approximately 63 light-years from Earth
+
+Image Credit:
+NASA, ESA, CSA, STScI, Ralf Crawford (STScI)
+
+Original Source:
+https://science.nasa.gov/missions/webb/nasas-webb-discovers-hidden-planet-in-famous-star-system/
+
+Description:
+An artist's concept showing the Beta Pictoris
+planetary system and its three known giant planets.
+
+NASA's James Webb Space Telescope helped identify
+Beta Pictoris d by detecting the chemical
+fingerprint of its atmosphere.
+
+The discovery demonstrated a new way to identify
+exoplanets hidden within bright debris disks.
+
+Telescope: James Webb Space Telescope
+Instrument: Near-Infrared Spectrograph (NIRSpec)
+Image Type: Artist's Concept
+Discovery Announcement: July 15, 2026

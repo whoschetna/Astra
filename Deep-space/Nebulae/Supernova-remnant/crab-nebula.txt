@@ -1,0 +1,31 @@
+Image Title: Crab Nebula (2024)
+
+Object Name: Crab Nebula
+Catalogue Name: Messier 1 (M1), NGC 1952
+Nebula Type: Supernova Remnant
+Constellation: Taurus
+
+Image Credit:
+NASA, ESA, STScI, William Blair (JHU)
+
+Image Processing:
+Joseph DePasquale (STScI)
+
+Original Source:
+https://science.nasa.gov/asset/hubble/crab-nebula-2024/
+
+Description:
+A detailed Hubble Space Telescope image of the Crab
+Nebula, the expanding remains of a supernova explosion.
+
+The image reveals intricate filaments of gas and dust,
+along with synchrotron radiation produced by the
+interaction between the central pulsar's magnetic
+field and the surrounding nebular material.
+
+Distance: Approximately 6,500 light-years
+Telescope: Hubble Space Telescope
+Instrument: Wide Field Camera 3 (WFC3/UVIS)
+Observation Period: February–April 2024
+Image Release Date: March 23, 2026
+Image Type: Processed telescope observation

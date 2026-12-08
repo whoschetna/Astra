@@ -1,0 +1,27 @@
+Image Title: COSMOS Field MoM-z14 Galaxy (NIRCam Image)
+
+Object Name: MoM-z14
+Object Type: Early-Universe Galaxy
+
+Image Credit:
+NASA, ESA, CSA, STScI, Rohan Naidu (MIT)
+Image Processing: Joseph DePasquale (STScI)
+
+Original Source:
+https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/
+
+Description:
+An image of galaxy MoM-z14 captured by NASA's
+James Webb Space Telescope.
+
+The galaxy existed approximately 280 million
+years after the Big Bang, making it one of the
+earliest confirmed galaxies observed by Webb.
+
+Its light travelled through space for approximately
+13.5 billion years before reaching the telescope.
+
+Telescope: James Webb Space Telescope
+Instrument: Near-Infrared Camera (NIRCam)
+Image Type: Processed telescope observation
+Discovery Announcement: January 28, 2026

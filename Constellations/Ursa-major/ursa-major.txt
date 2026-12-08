@@ -1,0 +1,26 @@
+Image Title: Constellation Ursa Major
+
+Object Name: Ursa Major
+Common Name: The Great Bear
+Abbreviation: UMa
+Constellation Type: Northern Constellation
+
+Image Credit:
+A. Fujii
+
+Original Source:
+https://science.nasa.gov/asset/hubble/constellation-ursa-major/
+
+Description:
+A ground-based photograph of Ursa Major, one of
+the largest constellations in the northern sky.
+
+It contains the familiar Big Dipper asterism,
+also known as the Plough in some regions.
+
+Notable Objects:
+M81 (Bode's Galaxy)
+M82 (Cigar Galaxy)
+Visible Feature: Big Dipper
+Image Release Date: March 6, 2007
+Image Type: Ground-based astronomical photograph

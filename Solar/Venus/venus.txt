@@ -1,0 +1,19 @@
+Image Title: Venus from Mariner 10
+NASA Image ID: PIA23791
+
+Image Credit: NASA/JPL-Caltech
+Image Processing: Kevin M. Gill
+
+Original Image:
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23791/figures/PIA23791_fig2.jpg
+
+Reference Page:
+https://science.nasa.gov/photojournal/venus-from-mariner-10/
+
+Description:
+A view of Venus captured by NASA's
+Mariner 10 spacecraft in February 1974,
+showing its dense global cloud layer.
+
+Mission: Mariner 10
+Image Type: Processed spacecraft image

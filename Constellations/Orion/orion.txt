@@ -1,0 +1,25 @@
+Image Title: Orion Constellation
+
+Object Name: Orion
+Common Name: The Hunter
+Abbreviation: Ori
+Constellation Type: Equatorial Constellation
+
+Image Credit:
+A. Fujii
+
+Original Source:
+https://science.nasa.gov/asset/hubble/orion-constellation/
+
+Description:
+A ground-based photograph of Orion, one of the
+most recognizable constellations in the night sky.
+
+Its distinctive pattern includes the three stars
+of Orion's Belt, the red supergiant Betelgeuse,
+and the bright blue star Rigel.
+
+Notable Object: Orion Nebula (M42)
+Visible Feature: Orion's Belt
+Image Release Date: January 11, 2006
+Image Type: Ground-based astronomical photograph

@@ -1,0 +1,22 @@
+Image Title: Hubble Views Irregular Galaxy ESO 245-5
+
+Object Name: ESO 245-5
+Galaxy Type: Irregular Galaxy
+Galaxy Classification: IB(s)m
+
+Image Credit:
+ESA/Hubble & NASA, M. Messa
+
+Original Source:
+https://science.nasa.gov/image-detail/hubble-eso2455-potw2406a/
+
+Description:
+A Hubble Space Telescope image of the irregular
+galaxy ESO 245-5. The galaxy has no clearly defined
+spiral structure and contains a dense field of stars
+against a background of gas, dust and distant objects.
+
+Distance: Approximately 15 million light-years
+Telescope: Hubble Space Telescope
+Observation Date: February 5, 2024
+Image Type: Processed telescope observation

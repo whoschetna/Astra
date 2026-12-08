@@ -1,0 +1,21 @@
+Image Title: Haumea From Hubble
+
+Image Credit:
+NASA, ESA, and D. Ragozzine (Brigham Young University)
+
+Image Processing:
+Gladys Kober (NASA/Catholic University of America)
+
+Original Source:
+https://science.nasa.gov/image-detail/haumea-30jun2015-22-28ok2-final-16x9/
+
+Description:
+This Hubble Space Telescope observation shows dwarf
+planet Haumea alongside its two moons, Namaka and
+Hi'iaka. The image was processed using observations
+gathered by Hubble's Wide Field Camera 3.
+
+Observation Date: June 30, 2015
+Telescope: Hubble Space Telescope
+Instrument: Wide Field Camera 3 (WFC3)
+Image Type: Processed telescope observation

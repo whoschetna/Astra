@@ -1,0 +1,29 @@
+Image Title: Black Hole Accretion Disk Visualization
+
+Subject:
+Simulated Black Hole and Accretion Disk
+
+Image Credit:
+NASA's Goddard Space Flight Center/Jeremy Schnittman
+
+Visualizer:
+Jeremy Schnittman (NASA/GSFC)
+
+Producer:
+Scott Wiessinger
+
+Original Source:
+https://science.nasa.gov/svs/black-hole-accretion-disk-visualization/
+
+Description:
+A scientific visualization showing a simulated
+black hole surrounded by a rapidly rotating disk
+of hot gas.
+
+The black hole's extreme gravity bends and distorts
+light from the accretion disk, creating unusual
+visual effects predicted by Einstein's general
+theory of relativity.
+
+Visualization Published: September 25, 2019
+Image Type: Scientific visualization

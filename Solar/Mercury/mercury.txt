@@ -1,0 +1,11 @@
+Image Title: Mercury Globe: 0°N, 180°E
+NASA Image ID: PIA15162
+Image Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+Original Source: https://science.nasa.gov/photojournal/mercury-globe-0n-180e/
+
+Description:
+A full-globe view of Mercury created from a global mosaic of images captured by NASA's MESSENGER spacecraft. The view highlights the planet's heavily cratered surface, including the prominent Caloris basin.
+
+Mission: MESSENGER
+Instrument: Mercury Dual Imaging System (MDIS)
+Image Type: Orthographic projection

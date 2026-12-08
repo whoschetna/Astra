@@ -1,0 +1,22 @@
+Image Title: Charon
+NASA Image ID: PIA19968
+
+Image Credit:
+NASA/Johns Hopkins University Applied Physics Laboratory/
+Southwest Research Institute
+
+Original Source:
+https://science.nasa.gov/image-detail/pia19968-charonmoon/
+
+Description:
+A high-resolution enhanced-colour view of Charon,
+Pluto's largest moon, captured by NASA's New Horizons
+spacecraft shortly before its closest approach to
+Pluto on July 14, 2015.
+
+The image reveals Charon's varied surface and its
+distinctive reddish polar region.
+
+Mission: New Horizons
+Spacecraft: New Horizons
+Image Type: Enhanced-colour spacecraft image

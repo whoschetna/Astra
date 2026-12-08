@@ -1,0 +1,19 @@
+Image Title: Europa's Stunning Surface
+NASA Image ID: PIA19048
+
+Image Credit:
+NASA/JPL-Caltech/SETI Institute
+
+Original Source:
+https://science.nasa.gov/resource/europas-stunning-surface/
+
+Description:
+A realistic-colour global view of Jupiter's icy moon
+Europa, created using observations from NASA's Galileo
+spacecraft. Long cracks and ridges cross its frozen
+surface, revealing its complex geological history.
+
+Mission: Galileo
+Spacecraft: Galileo
+Instrument: Solid-State Imaging (SSI)
+Image Type: Processed spacecraft image

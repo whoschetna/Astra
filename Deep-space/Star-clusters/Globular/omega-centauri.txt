@@ -1,0 +1,26 @@
+Image Title: Omega Centauri
+
+Object Name: Omega Centauri
+Catalogue Name: NGC 5139
+Cluster Type: Globular Star Cluster
+Constellation: Centaurus
+
+Image Credit:
+NASA, ESA, and the Hubble SM4 ERO Team
+
+Original Source:
+https://science.nasa.gov/asset/hubble/omega-centauri/
+
+Description:
+A Hubble Space Telescope view of Omega Centauri,
+one of the largest and most massive globular
+star clusters associated with the Milky Way.
+
+The cluster contains millions of stars packed
+together in a dense, roughly spherical structure.
+
+Distance: Approximately 17,000 light-years
+Telescope: Hubble Space Telescope
+Instrument: Wide Field Camera 3 (WFC3)
+Image Type: Processed telescope observation
+Image Release Date: September 9, 2009

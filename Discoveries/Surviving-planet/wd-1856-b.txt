@@ -1,0 +1,28 @@
+Image Title: Exoplanet WD 1856 b (Artist's Concept)
+
+Object Name: WD 1856 b
+Host Star: WD 1856+534
+Object Type: Gas Giant Exoplanet
+Host Star Type: White Dwarf
+
+Image Credit:
+NASA, ESA, CSA, Ralf Crawford (STScI)
+
+Original Source:
+https://science.nasa.gov/asset/webb/exoplanet-wd-1856-b-artists-concept/
+
+Description:
+An artist's concept of exoplanet WD 1856 b,
+a Jupiter-sized planet orbiting a white dwarf.
+
+The planet survived the transformation of its
+host star into a red giant and later a white dwarf.
+
+Webb observations measured its temperature
+and detected molecules in its atmosphere,
+helping scientists investigate how it reached
+its unusually close orbit.
+
+Telescope: James Webb Space Telescope
+Image Type: Artist's Concept
+Discovery Announcement: July 1, 2026

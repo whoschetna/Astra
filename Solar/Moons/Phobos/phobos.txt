@@ -1,0 +1,20 @@
+Image Title: Phobos from 6,800 Kilometers (Color)
+NASA Image ID: PIA10368
+
+Image Credit:
+NASA/JPL-Caltech/University of Arizona
+
+Original Source:
+https://www.jpl.nasa.gov/images/pia10368-phobos-from-6800-kilometers-color/
+
+Description:
+A colour image of Phobos captured by the HiRISE camera
+aboard NASA's Mars Reconnaissance Orbiter on March 23,
+2008. The large Stickney crater is visible in the lower
+right portion of the image.
+
+Mission: Mars Reconnaissance Orbiter
+Spacecraft: Mars Reconnaissance Orbiter (MRO)
+Instrument: High Resolution Imaging Science Experiment
+            (HiRISE)
+Image Type: Processed spacecraft image

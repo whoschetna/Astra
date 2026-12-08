@@ -1,0 +1,21 @@
+Image Title: Ganymede – Galileo
+NASA Image ID: PIA00716
+
+Image Credit:
+NASA/JPL
+
+Original Source:
+https://science.nasa.gov/resource/ganymede-galileo/
+
+Description:
+A natural-colour view of Jupiter's moon Ganymede
+captured by NASA's Galileo spacecraft during its
+first encounter with the satellite on June 26, 1996.
+
+The image shows older, heavily cratered dark regions
+alongside younger, brighter terrain.
+
+Mission: Galileo
+Spacecraft: Galileo
+Instrument: Solid-State Imaging (SSI)
+Image Type: Processed spacecraft image

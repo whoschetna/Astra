@@ -1,0 +1,30 @@
+Image Title: Interstellar Comet 3I/ATLAS (NIRSpec IFU)
+
+Object Name: 3I/ATLAS
+Object Type: Interstellar Comet
+Classification: Third Confirmed Interstellar Comet
+
+Image Credit:
+NASA, ESA, CSA, STScI,
+Martin Cordiner (CUA, NASA-GSFC)
+Image Processing: Alyssa Pagan (STScI)
+
+Original Source:
+https://science.nasa.gov/missions/webb/nasas-webb-finds-clues-to-ancient-distant-origin-of-comet-3i-atlas/
+
+Description:
+A scientific image showing chemical measurements
+of interstellar comet 3I/ATLAS made by NASA's
+James Webb Space Telescope.
+
+Webb detected unusual amounts of heavy hydrogen
+and carbon isotopes in the comet.
+
+These chemical clues suggest that the object
+may have formed in a very cold environment
+billions of years before our Solar System.
+
+Telescope: James Webb Space Telescope
+Instrument: Near-Infrared Spectrograph (NIRSpec)
+Image Type: Processed scientific observation
+Discovery Announcement: June 22, 2026

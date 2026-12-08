@@ -1,0 +1,22 @@
+Image Title: Global Color Mosaic of Triton
+NASA Image ID: PIA00317
+
+Image Credit:
+NASA/JPL/USGS
+
+Original Source:
+https://science.nasa.gov/photojournal/global-color-mosaic-of-triton/
+
+Description:
+A global colour mosaic of Neptune's largest moon
+Triton, captured by NASA's Voyager 2 spacecraft
+during its 1989 flyby of the Neptune system.
+
+The image combines observations taken through
+orange, violet and ultraviolet filters to create
+a colour representation of Triton's surface.
+
+Mission: Voyager Program
+Spacecraft: Voyager 2
+Instrument: Imaging Science Subsystem
+Image Type: Processed spacecraft image

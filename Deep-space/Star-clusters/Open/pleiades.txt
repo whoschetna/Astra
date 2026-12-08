@@ -1,0 +1,29 @@
+Image Title: Pink Pleiades
+NASA Image ID: PIA09262
+
+Object Name: Pleiades
+Catalogue Name: Messier 45 (M45)
+Alternative Name: Seven Sisters
+Cluster Type: Open Star Cluster
+Constellation: Taurus
+
+Image Credit:
+NASA/JPL-Caltech
+
+Original Source:
+https://science.nasa.gov/photojournal/pink-pleiades/
+
+Description:
+An infrared image of the Pleiades star cluster
+captured by NASA's Spitzer Space Telescope.
+
+The image reveals clouds of dust surrounding
+the cluster's bright stars, creating a distinctive
+appearance in infrared wavelengths.
+
+Distance: Approximately 445 light-years
+Telescope: Spitzer Space Telescope
+Instrument: Infrared Array Camera (IRAC)
+Mission: Spitzer Space Telescope
+Image Type: Processed infrared observation
+Image Release Date: April 16, 2007

@@ -1,0 +1,22 @@
+Image Title: Hubble Messier 51 (M51)
+
+Object Name: Whirlpool Galaxy
+Catalogue Name: Messier 51 (M51 / NGC 5194)
+Galaxy Type: Spiral Galaxy
+
+Image Credit:
+NASA, ESA, S. Beckwith (STScI), and the
+Hubble Heritage Team (STScI/AURA)
+
+Original Source:
+https://science.nasa.gov/image-detail/hubble_m51/
+
+Description:
+A face-on view of the Whirlpool Galaxy, showing its
+prominent spiral arms, bright central region, dust
+lanes and star-forming regions.
+
+Distance: Approximately 31 million light-years
+Telescope: Hubble Space Telescope
+Instrument: Advanced Camera for Surveys (ACS)
+Image Type: Processed telescope observation

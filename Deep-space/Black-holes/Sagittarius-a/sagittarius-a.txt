@@ -1,0 +1,26 @@
+Image Title: First Image of Sagittarius A*
+
+Object Name: Sagittarius A*
+Alternative Name: Sgr A*
+Object Type: Supermassive Black Hole
+Location: Centre of the Milky Way Galaxy
+
+Image Credit:
+Event Horizon Telescope Collaboration
+
+Original Source:
+https://www.nsf.gov/news/media-toolkits/event-horizon-telescope
+
+Description:
+The first image of Sagittarius A*, the supermassive
+black hole located at the centre of our Milky Way galaxy.
+
+The bright ring is produced by glowing gas orbiting
+the black hole. Its dark central region is known
+as the black hole's shadow.
+
+Mass: Approximately 4 million solar masses
+Observatory: Event Horizon Telescope (EHT)
+Observation Year: 2017
+Image Release Date: May 12, 2022
+Image Type: Radio interferometry image

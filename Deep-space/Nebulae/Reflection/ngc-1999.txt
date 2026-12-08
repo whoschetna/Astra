@@ -1,0 +1,25 @@
+Image Title: Cosmic Keyhole – NGC 1999
+
+Object Name: NGC 1999
+Nebula Type: Reflection Nebula
+Constellation: Orion
+
+Image Credit:
+ESA/Hubble & NASA, ESO, K. Noll
+
+Original Source:
+https://science.nasa.gov/image-detail/cosmic-keyhole-2/
+
+Description:
+A Hubble Space Telescope portrait of NGC 1999,
+a reflection nebula near the Orion Nebula.
+
+The nebula's dust reflects light from the young star
+V380 Orionis. A striking dark keyhole-shaped region
+appears near its centre.
+
+Distance: Approximately 1,350 light-years
+Telescope: Hubble Space Telescope
+Instrument: Wide Field Planetary Camera 2 (WFPC2)
+Observation Period: Archival observations from 1999
+Image Type: Processed telescope observation

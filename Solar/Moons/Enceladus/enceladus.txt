@@ -1,0 +1,23 @@
+Image Title: Taking a Shine to Enceladus
+NASA Image ID: PIA17216
+
+Image Credit:
+NASA/JPL-Caltech/Space Science Institute
+
+Original Source:
+https://science.nasa.gov/resource/taking-a-shine-to-enceladus/
+
+Description:
+Saturn's moon Enceladus appears brightly illuminated
+against the planet and its rings in this image captured
+by NASA's Cassini spacecraft.
+
+Its highly reflective icy surface is continually coated
+with fresh ice particles originating partly from the
+plumes near its south pole.
+
+Observation Date: June 28, 2007
+Mission: Cassini-Huygens
+Spacecraft: Cassini
+Instrument: Imaging Science Subsystem – Narrow-Angle Camera
+Image Type: Processed spacecraft image

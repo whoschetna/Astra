@@ -1,0 +1,23 @@
+Image Title: Titan Up Front
+NASA Image ID: PIA14909
+
+Image Credit:
+NASA/JPL-Caltech/Space Science Institute
+
+Original Source:
+https://science.nasa.gov/resource/titan-up-front/
+
+Description:
+Saturn's largest moon Titan passes in front of the
+planet and its rings in this natural-colour image
+captured by NASA's Cassini spacecraft.
+
+The image reveals Titan's thick atmosphere and
+its detached northern polar haze layer.
+
+Observation Date: May 21, 2011
+Mission: Cassini-Huygens
+Spacecraft: Cassini
+Instrument: Imaging Science Subsystem (ISS)
+             Narrow-Angle Camera
+Image Type: Processed spacecraft image

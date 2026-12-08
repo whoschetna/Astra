@@ -1,0 +1,19 @@
+Image Title: Global Image of Io (True Color)
+NASA Image ID: PIA02308
+
+Image Credit:
+NASA/JPL/University of Arizona
+
+Original Source:
+https://science.nasa.gov/photojournal/global-image-of-io-true-color/
+
+Description:
+A global colour mosaic of Jupiter's moon Io captured
+by NASA's Galileo spacecraft on July 3, 1999.
+The image reveals the moon's varied surface colours
+and features associated with its volcanic activity.
+
+Mission: Galileo
+Spacecraft: Galileo
+Instrument: Solid-State Imaging (SSI)
+Image Type: Processed spacecraft image

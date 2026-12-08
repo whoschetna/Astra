@@ -1,0 +1,30 @@
+Image Title: The Antennae Galaxies
+
+Object Names:
+NGC 4038 and NGC 4039
+
+Galaxy Type:
+Interacting Galaxies
+
+Image Credit:
+NASA, ESA, and the Hubble Heritage Team
+(STScI/AURA)-ESA/Hubble Collaboration
+
+Acknowledgment:
+B. Whitmore (Space Telescope Science Institute)
+
+Original Source:
+https://science.nasa.gov/image-detail/antennae-galaxies-2/
+
+Description:
+A Hubble Space Telescope image of the Antennae
+Galaxies, a pair of galaxies interacting through
+gravitational forces.
+
+Their long tidal tails, dust lanes and bright
+star-forming regions reveal the dramatic effects
+of this ongoing galactic collision.
+
+Distance: Approximately 62 million light-years
+Telescope: Hubble Space Telescope
+Image Type: Processed telescope observation

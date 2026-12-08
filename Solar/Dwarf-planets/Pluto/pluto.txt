@@ -1,0 +1,24 @@
+Image Title: Color Image of Pluto
+NASA Image ID: PIA20291
+
+Image Credit:
+NASA/Johns Hopkins University Applied Physics Laboratory/
+Southwest Research Institute
+
+Original Source:
+https://images.nasa.gov/details/PIA20291
+
+Description:
+Pluto nearly fills the frame in this image captured by
+NASA's New Horizons spacecraft on July 13, 2015.
+It was the most detailed image sent to Earth before
+the spacecraft's closest approach to Pluto.
+
+The image combines high-resolution monochrome
+observations with lower-resolution colour information.
+
+Mission: New Horizons
+Spacecraft: New Horizons
+Instrument: LORRI (Long Range Reconnaissance Imager)
+Additional Colour Data: Ralph instrument
+Image Type: Processed spacecraft image

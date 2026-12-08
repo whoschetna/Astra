@@ -1,0 +1,26 @@
+Image Title: First Image of a Black Hole
+
+Object Name: M87*
+Host Galaxy: Messier 87 (M87)
+Object Type: Supermassive Black Hole
+
+Image Credit:
+Event Horizon Telescope Collaboration
+
+Original Source:
+https://science.nasa.gov/resource/first-image-of-a-black-hole/
+
+Description:
+The first direct visual evidence of a supermassive
+black hole, located at the centre of the galaxy M87.
+
+The bright ring represents emission from hot gas
+swirling around the black hole. Its dark central
+region is known as the black hole's shadow.
+
+Distance: Approximately 55 million light-years
+Mass: Approximately 6.5 billion solar masses
+Observatory: Event Horizon Telescope (EHT)
+Observation Year: 2017
+Image Release Date: April 10, 2019
+Image Type: Radio interferometry image

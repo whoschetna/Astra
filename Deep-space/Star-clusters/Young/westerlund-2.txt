@@ -1,0 +1,32 @@
+Image Title: Westerlund 2
+
+Object Name: Westerlund 2
+Associated Region: Gum 29
+Cluster Type: Young Star Cluster
+Constellation: Carina
+
+Image Credit:
+NASA, ESA, the Hubble Heritage Team (STScI/AURA),
+A. Nota (ESA/STScI), and the Westerlund 2
+Science Team
+
+Original Source:
+https://science.nasa.gov/asset/hubble/westerlund-2/
+
+Description:
+A Hubble Space Telescope image of Westerlund 2,
+a young cluster containing approximately 3,000 stars.
+
+The cluster lies within the star-forming region
+Gum 29, surrounded by clouds of gas and dust.
+Its massive young stars produce intense radiation
+and stellar winds that shape the surrounding region.
+
+Distance: Approximately 20,000 light-years
+Age: Approximately 2 million years
+Telescope: Hubble Space Telescope
+Instruments:
+Advanced Camera for Surveys (ACS)
+Wide Field Camera 3 (WFC3)
+Image Type: Processed telescope observation
+Image Release Date: May 28, 2020

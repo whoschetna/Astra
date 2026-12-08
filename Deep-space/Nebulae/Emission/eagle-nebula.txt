@@ -1,0 +1,24 @@
+Image Title: Eagle Nebula – Pillars of Creation
+
+Object Name: Eagle Nebula
+Catalogue Name: Messier 16 (M16), NGC 6611
+Nebula Type: Emission Nebula
+
+Image Credit:
+NASA, ESA, and the Hubble Heritage Team (STScI/AURA)
+
+Original Source:
+https://science.nasa.gov/asset/hubble/eagle-nebula-pillars-of-creation/
+
+Description:
+A Hubble Space Telescope view of the famous Pillars
+of Creation, three towering columns of gas and dust
+inside the Eagle Nebula. The structures are part of
+an active star-forming region where new stars are
+forming within dense clouds of material.
+
+Distance: Approximately 6,500 light-years
+Telescope: Hubble Space Telescope
+Instrument: Wide Field Camera 3 (WFC3/UVIS)
+Observation Period: Late 2014
+Image Type: Processed telescope observation

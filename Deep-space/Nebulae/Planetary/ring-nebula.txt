@@ -1,0 +1,25 @@
+Image Title: Hubble Captures a Ring
+
+Object Name: Ring Nebula
+Catalogue Name: Messier 57 (M57), NGC 6720
+Nebula Type: Planetary Nebula
+Constellation: Lyra
+
+Image Credit:
+NASA, ESA, and the Hubble Heritage (STScI/AURA)-
+ESA/Hubble Collaboration
+
+Original Source:
+https://science.nasa.gov/asset/hubble/hubble-captures-a-ring/
+
+Description:
+A detailed visible-light image of the Ring Nebula
+captured by the Hubble Space Telescope. The image
+reveals the complex structure of gas expelled by
+a dying Sun-like star.
+
+Distance: Approximately 2,300 light-years
+Telescope: Hubble Space Telescope
+Instrument: Wide Field Camera 3 (WFC3/UVIS)
+Observation Date: September 19, 2011
+Image Type: Processed telescope observation

@@ -1,0 +1,32 @@
+Image Title: SN 2025pht in NGC 1637
+
+Object Name: SN 2025pht
+Host Galaxy: NGC 1637
+Event Type: Supernova
+Progenitor: Red Supergiant Star
+
+Image Credit:
+NASA, ESA, CSA, STScI,
+Charles Kilpatrick (Northwestern),
+Aswin Suresh (Northwestern)
+Image Processing: Joseph DePasquale (STScI)
+
+Original Source:
+https://science.nasa.gov/missions/webb/nasas-webb-telescope-locates-former-star-that-exploded-as-supernova/
+
+Description:
+A combined James Webb and Hubble view of
+supernova SN 2025pht in galaxy NGC 1637.
+
+By examining earlier observations, researchers
+identified the red supergiant star that later
+exploded as a supernova.
+
+The discovery provided a rare opportunity to
+connect a star's life before its explosion with
+the event that followed.
+
+Telescopes: James Webb Space Telescope and
+Hubble Space Telescope
+Image Type: Combined telescope observations
+Discovery Announcement: February 23, 2026

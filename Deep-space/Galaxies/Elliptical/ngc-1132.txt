@@ -1,0 +1,24 @@
+Image Title: Elliptical Galaxy NGC 1132 – Hubble
+
+Object Name: NGC 1132
+Galaxy Type: Elliptical Galaxy
+
+Image Credit:
+NASA, ESA, and the Hubble Heritage (STScI/AURA)-
+ESA/Hubble Collaboration
+
+Acknowledgment:
+M. West (ESO, Chile)
+
+Original Source:
+https://science.nasa.gov/asset/hubble/elliptical-galaxy-ngc-1132-hubble/
+
+Description:
+A Hubble Space Telescope image of NGC 1132, a large
+elliptical galaxy surrounded by smaller dwarf galaxies
+and numerous distant background galaxies.
+
+Distance: Approximately 318 million light-years
+Telescope: Hubble Space Telescope
+Instrument: Advanced Camera for Surveys (ACS)
+Image Type: Processed telescope observation

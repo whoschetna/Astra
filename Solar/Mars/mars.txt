@@ -1,0 +1,16 @@
+Image Title: Global Color Views of Mars
+NASA Image ID: PIA00407
+
+Image Credit: NASA/JPL/USGS
+
+Original Source:
+https://images.nasa.gov/details/PIA00407
+
+Description:
+A global colour mosaic of Mars assembled
+from approximately 1,000 images captured
+by NASA's Viking Orbiter 1.
+
+Mission: Viking
+Spacecraft: Viking Orbiter 1
+Image Type: Global colour mosaic
