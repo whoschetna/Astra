@@ -4012,3 +4012,1215 @@ p {
         z-index: 1;
     }
 }
+
+/* =========================================
+   DISCOVERIES — INTRODUCTION
+========================================= */
+
+.discoveries-intro {
+    padding: 95px 0 110px;
+    background: var(--midnight);
+}
+
+.discoveries-intro-top {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 70px;
+    align-items: end;
+    margin-bottom: 55px;
+}
+
+.discoveries-intro-heading {
+    max-width: 800px;
+}
+
+.discoveries-intro-heading .constellation-kicker {
+    display: block;
+    margin-top: 35px;
+}
+
+.discoveries-intro-heading h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(52px, 7vw, 86px);
+    font-weight: 400;
+    line-height: 1.08;
+    color: var(--moonlight);
+    margin: 20px 0 25px;
+}
+
+.discoveries-intro-heading > p {
+    max-width: 590px;
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.discoveries-intro-side {
+    padding: 0 0 7px 25px;
+    border-left: 1px solid rgba(232, 234, 242, 0.2);
+}
+
+.discoveries-side-number {
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    color: var(--starlight);
+}
+
+.discoveries-intro-side p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 15px 0 0;
+}
+
+.discoveries-hero {
+    position: relative;
+    height: 510px;
+    overflow: hidden;
+}
+
+.discoveries-hero::after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(11, 16, 32, 0.65)
+    );
+    pointer-events: none;
+}
+
+.discoveries-hero img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.discoveries-hero:hover img {
+    transform: scale(1.025);
+}
+
+.discoveries-hero .image-caption {
+    position: absolute;
+    z-index: 1;
+    left: 25px;
+    bottom: 20px;
+}
+
+.discoveries-intro-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.discoveries-intro-bottom p {
+    max-width: 510px;
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* Discoveries introduction — responsive */
+
+@media (max-width: 991px) {
+    .discoveries-intro-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .discoveries-intro-side {
+        max-width: 400px;
+    }
+
+    .discoveries-hero {
+        height: 400px;
+    }
+}
+
+@media (max-width: 767px) {
+    .discoveries-intro {
+        padding: 70px 0 80px;
+    }
+
+    .discoveries-intro-heading h1 {
+        font-size: 53px;
+    }
+
+    .discoveries-hero {
+        height: 290px;
+    }
+
+    .discoveries-hero .image-caption {
+        left: 15px;
+        bottom: 15px;
+    }
+
+    .discoveries-intro-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* =========================================
+   DISCOVERIES — MOM-Z14
+========================================= */
+
+.mom-discovery {
+    padding: 105px 0;
+    background: var(--deep-space);
+}
+
+.discovery-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.16);
+    margin-bottom: 55px;
+}
+
+.discovery-category {
+    font-family: "Space Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--mist);
+}
+
+.mom-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.mom-image {
+    height: 500px;
+    overflow: hidden;
+}
+
+.mom-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.mom-image:hover img {
+    transform: scale(1.035);
+}
+
+.mom-story {
+    max-width: 470px;
+}
+
+.mom-story h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 66px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 5px;
+}
+
+.mom-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--moonlight);
+    margin: 15px 0 25px;
+}
+
+.mom-story > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.mom-highlight {
+    margin-top: 30px;
+    padding: 20px 0 0 20px;
+    border-left: 2px solid var(--nebula);
+}
+
+.mom-highlight p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 12px 0 0;
+}
+
+.mom-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 75px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.mom-fact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px 20px;
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.mom-fact:first-child {
+    padding-left: 0;
+}
+
+.mom-fact:last-child {
+    border-right: none;
+}
+
+.mom-source {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.mom-source a {
+    width: fit-content;
+    color: var(--starlight);
+    font-size: 11px;
+    line-height: 1.8;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.35);
+    padding-bottom: 5px;
+}
+
+.mom-source a span {
+    margin-left: 8px;
+}
+
+.mom-source a:hover {
+    color: var(--moonlight);
+}
+
+/* MoM-z14 — responsive */
+
+@media (max-width: 991px) {
+    .mom-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .mom-story {
+        max-width: 700px;
+    }
+}
+
+@media (max-width: 767px) {
+    .mom-discovery {
+        padding: 75px 0;
+    }
+
+    .discovery-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .mom-image {
+        height: 300px;
+    }
+
+    .mom-story h2 {
+        font-size: 54px;
+    }
+
+    .mom-facts {
+        grid-template-columns: 1fr;
+    }
+
+    .mom-fact,
+    .mom-fact:first-child {
+        padding: 20px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .mom-fact:last-child {
+        border-bottom: none;
+    }
+}
+
+/* =========================================
+   DISCOVERIES — BETA PICTORIS D
+========================================= */
+
+.beta-discovery {
+    padding: 110px 0;
+    background: var(--midnight);
+}
+
+.beta-intro {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 60px;
+    align-items: end;
+    margin-bottom: 60px;
+}
+
+.beta-intro h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 66px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 0;
+}
+
+.beta-intro > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0 0 8px;
+}
+
+.beta-feature {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.beta-story {
+    max-width: 460px;
+}
+
+.beta-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--moonlight);
+    margin: 0 0 25px;
+}
+
+.beta-story > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.beta-highlight {
+    margin-top: 30px;
+    padding: 20px 0 0 20px;
+    border-left: 2px solid var(--nebula);
+}
+
+.beta-highlight p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 12px 0 0;
+}
+
+.beta-image {
+    height: 480px;
+    overflow: hidden;
+}
+
+.beta-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.beta-image:hover img {
+    transform: scale(1.035);
+}
+
+.beta-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 75px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.beta-facts > div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px 20px;
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.beta-facts > div:first-child {
+    padding-left: 0;
+}
+
+.beta-facts > div:last-child {
+    border-right: none;
+}
+
+.beta-source {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.beta-source a {
+    width: fit-content;
+    color: var(--starlight);
+    font-size: 11px;
+    line-height: 1.8;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.35);
+    padding-bottom: 5px;
+}
+
+.beta-source a span {
+    margin-left: 8px;
+}
+
+.beta-source a:hover {
+    color: var(--moonlight);
+}
+
+/* Beta Pictoris d — responsive */
+
+@media (max-width: 991px) {
+    .beta-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .beta-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .beta-story {
+        max-width: 700px;
+    }
+}
+
+@media (max-width: 767px) {
+    .beta-discovery {
+        padding: 75px 0;
+    }
+
+    .beta-intro h2 {
+        font-size: 52px;
+    }
+
+    .beta-image {
+        height: 300px;
+    }
+
+    .beta-facts {
+        grid-template-columns: 1fr;
+    }
+
+    .beta-facts > div,
+    .beta-facts > div:first-child {
+        padding: 20px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .beta-facts > div:last-child {
+        border-bottom: none;
+    }
+}
+
+/* =========================================
+   DISCOVERIES — SN 2025PHT
+========================================= */
+
+.supernova-discovery {
+    padding: 110px 0;
+    background: var(--deep-space);
+}
+
+.supernova-heading {
+    max-width: 760px;
+    margin-bottom: 45px;
+}
+
+.supernova-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 68px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0;
+}
+
+.supernova-heading > p {
+    max-width: 560px;
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.supernova-image {
+    height: 500px;
+    overflow: hidden;
+}
+
+.supernova-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.supernova-image:hover img {
+    transform: scale(1.025);
+}
+
+.supernova-story {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+    margin: 85px 0 55px;
+}
+
+.supernova-story-heading h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--moonlight);
+    margin: 18px 0;
+}
+
+.supernova-story-copy p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.supernova-highlight {
+    max-width: 850px;
+    padding: 25px 30px;
+    border-left: 2px solid var(--nebula);
+    background: rgba(129, 117, 201, 0.07);
+}
+
+.supernova-highlight p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 12px 0 0;
+}
+
+.supernova-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 65px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.supernova-facts > div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px 18px;
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.supernova-facts > div:first-child {
+    padding-left: 0;
+}
+
+.supernova-facts > div:last-child {
+    border-right: none;
+}
+
+.supernova-source {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.supernova-source a {
+    width: fit-content;
+    color: var(--starlight);
+    font-size: 11px;
+    line-height: 1.8;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.35);
+    padding-bottom: 5px;
+}
+
+.supernova-source a span {
+    margin-left: 8px;
+}
+
+.supernova-source a:hover {
+    color: var(--moonlight);
+}
+
+/* SN 2025pht — responsive */
+
+@media (max-width: 991px) {
+    .supernova-story {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .supernova-story-heading {
+        max-width: 600px;
+    }
+
+    .supernova-facts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .supernova-facts > div:nth-child(2) {
+        border-right: none;
+    }
+
+    .supernova-facts > div:nth-child(3),
+    .supernova-facts > div:nth-child(4) {
+        border-top: 1px solid rgba(232, 234, 242, 0.13);
+    }
+}
+
+@media (max-width: 767px) {
+    .supernova-discovery {
+        padding: 75px 0;
+    }
+
+    .supernova-heading h2 {
+        font-size: 54px;
+    }
+
+    .supernova-image {
+        height: 280px;
+    }
+
+    .supernova-story {
+        margin: 65px 0 40px;
+    }
+
+    .supernova-story-heading h3 {
+        font-size: 31px;
+    }
+
+    .supernova-highlight {
+        padding: 20px;
+    }
+
+    .supernova-facts {
+        grid-template-columns: 1fr;
+    }
+
+    .supernova-facts > div,
+    .supernova-facts > div:first-child {
+        padding: 20px 0;
+        border-right: none;
+        border-top: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .supernova-facts > div:first-child {
+        border-top: none;
+    }
+}
+
+/* =========================================
+   DISCOVERIES — 3I/ATLAS
+========================================= */
+
+.atlas-discovery {
+    padding: 110px 0;
+    background: var(--midnight);
+}
+
+.atlas-heading {
+    max-width: 760px;
+    margin-bottom: 55px;
+}
+
+.atlas-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 70px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0;
+}
+
+.atlas-heading > p {
+    max-width: 590px;
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.atlas-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.atlas-image {
+    height: 490px;
+    overflow: hidden;
+}
+
+.atlas-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.atlas-image:hover img {
+    transform: scale(1.035);
+}
+
+.atlas-story {
+    max-width: 490px;
+}
+
+.atlas-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--moonlight);
+    margin: 20px 0;
+}
+
+.atlas-story > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.atlas-highlight {
+    margin-top: 28px;
+    padding: 20px 0 0 20px;
+    border-left: 2px solid var(--nebula);
+}
+
+.atlas-highlight p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 12px 0 0;
+}
+
+.atlas-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 75px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.atlas-facts > div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px 18px;
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.atlas-facts > div:first-child {
+    padding-left: 0;
+}
+
+.atlas-facts > div:last-child {
+    border-right: none;
+}
+
+.atlas-research {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 65px;
+    padding-top: 35px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.atlas-research h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0;
+}
+
+.atlas-research p {
+    max-width: 450px;
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.atlas-research-link {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.atlas-research-link a {
+    width: fit-content;
+    color: var(--starlight);
+    font-size: 11px;
+    line-height: 1.9;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.35);
+    padding-bottom: 5px;
+}
+
+.atlas-research-link a span {
+    margin-left: 8px;
+}
+
+.atlas-research-link a:hover {
+    color: var(--moonlight);
+}
+
+/* 3I/ATLAS — responsive */
+
+@media (max-width: 991px) {
+    .atlas-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .atlas-story {
+        max-width: 700px;
+    }
+
+    .atlas-facts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .atlas-facts > div:nth-child(2) {
+        border-right: none;
+    }
+
+    .atlas-facts > div:nth-child(3),
+    .atlas-facts > div:nth-child(4) {
+        border-top: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .atlas-research {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 767px) {
+    .atlas-discovery {
+        padding: 75px 0;
+    }
+
+    .atlas-heading h2 {
+        font-size: 55px;
+    }
+
+    .atlas-image {
+        height: 290px;
+    }
+
+    .atlas-facts {
+        grid-template-columns: 1fr;
+    }
+
+    .atlas-facts > div,
+    .atlas-facts > div:first-child {
+        padding: 20px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .atlas-facts > div:last-child {
+        border-bottom: none;
+    }
+
+    .atlas-research {
+        margin-top: 45px;
+    }
+}
+
+/* =========================================
+   DISCOVERIES — WD 1856 b
+========================================= */
+
+.wd-discovery {
+    padding: 110px 0;
+    background: var(--midnight);
+}
+
+.wd-heading {
+    margin-bottom: 55px;
+}
+
+.wd-heading h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: var(--moonlight);
+    margin: 18px 0 8px;
+}
+
+.wd-heading p {
+    color: var(--mist);
+    font-size: 1.15rem;
+}
+
+.wd-feature {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.wd-image {
+    overflow: hidden;
+}
+
+.wd-image img {
+    width: 100%;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.wd-image:hover img {
+    transform: scale(1.025);
+}
+
+.wd-story {
+    max-width: 520px;
+}
+
+.wd-story h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.2;
+    color: var(--moonlight);
+    margin: 18px 0 25px;
+}
+
+.wd-story > p {
+    color: var(--mist);
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.wd-highlight {
+    border-left: 2px solid var(--starlight);
+    padding: 18px 22px;
+    margin: 30px 0;
+    background: rgba(217, 197, 143, 0.045);
+}
+
+.wd-highlight p {
+    color: var(--moonlight);
+    line-height: 1.8;
+    margin: 10px 0 0;
+}
+
+.wd-source {
+    display: inline-block;
+    color: var(--starlight);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.4);
+    padding-bottom: 5px;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.wd-source:hover {
+    color: var(--moonlight);
+    border-color: var(--moonlight);
+}
+
+.wd-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 75px;
+    padding: 28px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.wd-facts > div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wd-credit {
+    color: var(--mist);
+    font-size: 0.78rem;
+    margin-top: 22px;
+    text-align: right;
+}
+
+/* WD 1856 b — Responsive */
+
+@media (max-width: 991px) {
+    .wd-feature {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .wd-story {
+        max-width: 720px;
+    }
+}
+
+@media (max-width: 767px) {
+    .wd-discovery {
+        padding: 70px 0;
+    }
+
+    .wd-heading {
+        margin-bottom: 35px;
+    }
+
+    .wd-facts {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+        margin-top: 50px;
+    }
+
+    .wd-credit {
+        text-align: left;
+        line-height: 1.7;
+    }
+}
+
+/* =========================================
+   DISCOVERIES — CLOSING
+========================================= */
+
+.discoveries-closing {
+    padding: 120px 0 100px;
+    background: var(--deep-space);
+    border-top: 1px solid rgba(232, 234, 242, 0.1);
+}
+
+.closing-content {
+    max-width: 750px;
+    margin: 0 auto 100px;
+    text-align: center;
+}
+
+.closing-content h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 1.08;
+    color: var(--moonlight);
+    margin: 30px 0;
+}
+
+.closing-content p {
+    max-width: 570px;
+    margin: 0 auto 35px;
+    color: var(--mist);
+    line-height: 1.9;
+}
+
+.closing-link {
+    display: inline-block;
+    color: var(--starlight);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.5);
+    padding-bottom: 7px;
+    transition: color 0.3s ease;
+}
+
+.closing-link:hover {
+    color: var(--moonlight);
+}
+
+.discovery-index {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.discovery-index > .fact-label {
+    display: block;
+    margin-bottom: 20px;
+}
+
+.discovery-index a {
+    display: grid;
+    grid-template-columns: 55px 1fr 180px;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 5px;
+    border-top: 1px solid rgba(232, 234, 242, 0.13);
+    text-decoration: none;
+    transition: padding 0.3s ease;
+}
+
+.discovery-index a:last-child {
+    border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.discovery-index a:hover {
+    padding-left: 14px;
+}
+
+.discovery-index a span:first-child {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--starlight);
+}
+
+.discovery-index a span:nth-child(2) {
+    color: var(--moonlight);
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem;
+}
+
+.discovery-index a span:last-child {
+    color: var(--mist);
+    font-size: 0.8rem;
+    text-align: right;
+}
+
+/* Discoveries closing — Responsive */
+
+@media (max-width: 767px) {
+    .discoveries-closing {
+        padding: 80px 0 70px;
+    }
+
+    .closing-content {
+        margin-bottom: 70px;
+    }
+
+    .discovery-index a {
+        grid-template-columns: 35px 1fr;
+        gap: 12px;
+    }
+
+    .discovery-index a span:last-child {
+        grid-column: 2;
+        text-align: left;
+        margin-top: -8px;
+    }
+}
