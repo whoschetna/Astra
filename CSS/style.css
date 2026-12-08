@@ -2301,3 +2301,1714 @@ p {
         font-size: 36px;
     }
 }
+
+/* =========================================
+   CONSTELLATIONS — INTRODUCTION
+========================================= */
+
+.constellation-intro {
+    padding: 75px 0 100px;
+    background: var(--midnight);
+}
+
+.constellation-intro-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.constellation-intro-edition {
+    color: var(--mist);
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.constellation-intro-heading {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: end;
+    gap: 65px;
+    margin-bottom: 55px;
+}
+
+.constellation-intro-heading h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(55px, 7vw, 88px);
+    line-height: 1.02;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 0;
+}
+
+.constellation-intro-heading p {
+    max-width: 440px;
+    color: var(--mist);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0 0 8px;
+}
+
+.constellation-hero-image {
+    height: 560px;
+    overflow: hidden;
+    position: relative;
+}
+
+.constellation-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.constellation-hero-image:hover img {
+    transform: scale(1.025);
+}
+
+.constellation-intro-bottom {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 65px;
+    margin-top: 38px;
+    align-items: start;
+}
+
+.constellation-intro-note {
+    color: var(--starlight);
+    font-family: "DM Serif Display", serif;
+    font-size: 22px;
+    line-height: 1.5;
+    max-width: 300px;
+    margin: 0;
+}
+
+.constellation-index {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid rgba(232, 234, 242, 0.18);
+}
+
+.constellation-index a {
+    padding: 15px 5px;
+    color: var(--mist);
+    text-decoration: none;
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.12);
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.constellation-index a:hover {
+    color: var(--starlight);
+    padding-left: 12px;
+}
+
+/* Constellation introduction — responsive */
+
+@media (max-width: 991px) {
+    .constellation-intro-heading {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .constellation-intro-heading p {
+        max-width: 600px;
+    }
+
+    .constellation-hero-image {
+        height: 440px;
+    }
+
+    .constellation-intro-bottom {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .constellation-intro-note {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 767px) {
+    .constellation-intro {
+        padding: 55px 0 75px;
+    }
+
+    .constellation-intro-top {
+        margin-bottom: 45px;
+        gap: 15px;
+    }
+
+    .constellation-intro-edition {
+        font-size: 8px;
+        text-align: right;
+    }
+
+    .constellation-intro-heading h1 {
+        font-size: 53px;
+    }
+
+    .constellation-intro-heading p {
+        font-size: 14px;
+    }
+
+    .constellation-hero-image {
+        height: 300px;
+    }
+
+    .constellation-index {
+        grid-template-columns: 1fr;
+    }
+
+    .constellation-intro-note {
+        font-size: 20px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — ORION
+========================================= */
+
+.constellation-section {
+    padding: 105px 0;
+    background: var(--deep-space);
+}
+
+.constellation-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 55px;
+}
+
+.constellation-season {
+    color: var(--mist);
+    font-family: "Space Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    text-align: right;
+}
+
+.orion-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.orion-image {
+    height: 530px;
+    overflow: hidden;
+}
+
+.orion-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.orion-image:hover img {
+    transform: scale(1.035);
+}
+
+.orion-story {
+    max-width: 450px;
+}
+
+.constellation-kicker {
+    color: var(--starlight);
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.orion-story h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 65px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 12px 0 5px;
+}
+
+.orion-intro {
+    color: var(--starlight) !important;
+    font-family: "DM Serif Display", serif;
+    font-size: 22px !important;
+    margin-bottom: 22px !important;
+}
+
+.orion-story > p {
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.orion-facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    margin-top: 30px;
+    padding-top: 22px;
+}
+
+.orion-facts > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.orion-facts > div:last-child {
+    grid-column: 1 / -1;
+}
+
+.orion-lower {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    margin-top: 110px;
+}
+
+.orion-stars h3,
+.orion-observe h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 17px 0 28px;
+}
+
+.orion-star-list {
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.orion-star {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 19px 0;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.12);
+}
+
+.orion-star-name {
+    color: var(--moonlight);
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+}
+
+.orion-star-detail {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.orion-observe {
+    padding: 32px;
+    border: 1px solid rgba(232, 234, 242, 0.16);
+    align-self: start;
+}
+
+.orion-observe h3 {
+    margin-bottom: 20px;
+}
+
+.orion-observe p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+/* Orion — responsive */
+
+@media (max-width: 991px) {
+    .orion-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .orion-image {
+        height: 420px;
+    }
+
+    .orion-story {
+        max-width: 650px;
+    }
+
+    .orion-lower {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+}
+
+@media (max-width: 767px) {
+    .constellation-section {
+        padding: 75px 0;
+    }
+
+    .constellation-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 35px;
+    }
+
+    .constellation-season {
+        text-align: left;
+    }
+
+    .orion-image {
+        height: 300px;
+    }
+
+    .orion-story h2 {
+        font-size: 52px;
+    }
+
+    .orion-lower {
+        margin-top: 75px;
+    }
+
+    .orion-observe {
+        padding: 25px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — CASSIOPEIA
+========================================= */
+
+.cassiopeia-section {
+    background: var(--midnight);
+}
+
+.cassiopeia-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.cassiopeia-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 65px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 12px 0 0;
+}
+
+.cassiopeia-heading > p {
+    max-width: 430px;
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0 0 8px;
+}
+
+.cassiopeia-feature {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.cassiopeia-image {
+    height: 430px;
+    overflow: hidden;
+}
+
+.cassiopeia-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.cassiopeia-image:hover img {
+    transform: scale(1.035);
+}
+
+.cassiopeia-side-note {
+    padding-left: 30px;
+    border-left: 1px solid rgba(232, 234, 242, 0.2);
+}
+
+.cassiopeia-side-note h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    line-height: 1.3;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 20px 0;
+}
+
+.cassiopeia-side-note p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.cassiopeia-details {
+    margin-top: 110px;
+}
+
+.cassiopeia-details-heading {
+    margin-bottom: 35px;
+}
+
+.cassiopeia-details-heading h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 0;
+}
+
+.cassiopeia-star-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.cassiopeia-star {
+    padding: 25px 20px;
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.cassiopeia-star:first-child {
+    padding-left: 0;
+}
+
+.cassiopeia-star:last-child {
+    border-right: none;
+}
+
+.cassiopeia-star-letter {
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    color: var(--starlight);
+}
+
+.cassiopeia-star h4 {
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 17px 0 12px;
+}
+
+.cassiopeia-star p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.cassiopeia-observe {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 55px;
+    align-items: center;
+    margin-top: 85px;
+    padding: 30px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.cassiopeia-observe h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 0;
+}
+
+.cassiopeia-observe > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* Cassiopeia — responsive */
+
+@media (max-width: 991px) {
+    .cassiopeia-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .cassiopeia-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .cassiopeia-side-note {
+        max-width: 650px;
+    }
+
+    .cassiopeia-star-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .cassiopeia-star:nth-child(3) {
+        border-right: none;
+    }
+
+    .cassiopeia-star:nth-child(4),
+    .cassiopeia-star:nth-child(5) {
+        border-top: 1px solid rgba(232, 234, 242, 0.13);
+    }
+}
+
+@media (max-width: 767px) {
+    .cassiopeia-heading h2 {
+        font-size: 52px;
+    }
+
+    .cassiopeia-image {
+        height: 300px;
+    }
+
+    .cassiopeia-side-note {
+        padding-left: 20px;
+    }
+
+    .cassiopeia-details {
+        margin-top: 75px;
+    }
+
+    .cassiopeia-star-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cassiopeia-star {
+        padding: 20px 15px;
+        border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .cassiopeia-star:nth-child(odd) {
+        border-right: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .cassiopeia-star:nth-child(even) {
+        border-right: none;
+    }
+
+    .cassiopeia-star:first-child {
+        padding-left: 15px;
+    }
+
+    .cassiopeia-star:last-child {
+        border-bottom: none;
+    }
+
+    .cassiopeia-observe {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 65px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — URSA MAJOR
+========================================= */
+
+.ursa-section {
+    background: var(--deep-space);
+}
+
+.ursa-heading {
+    max-width: 760px;
+    margin-bottom: 50px;
+}
+
+.ursa-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 68px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 12px 0;
+}
+
+.ursa-heading > p {
+    max-width: 570px;
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.ursa-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.ursa-feature-image {
+    height: 470px;
+    overflow: hidden;
+}
+
+.ursa-feature-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.ursa-feature-image:hover img {
+    transform: scale(1.035);
+}
+
+.ursa-feature-note {
+    max-width: 430px;
+    padding-left: 30px;
+    border-left: 1px solid rgba(232, 234, 242, 0.18);
+}
+
+.ursa-feature-note h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--moonlight);
+    margin: 18px 0;
+}
+
+.ursa-feature-note p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.ursa-star-map {
+    margin-top: 110px;
+}
+
+.ursa-map-heading {
+    margin-bottom: 35px;
+}
+
+.ursa-map-heading h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 0;
+}
+
+.ursa-star-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.ursa-star-item {
+    display: flex;
+    gap: 17px;
+    padding: 27px 22px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.ursa-star-item:nth-child(4n) {
+    border-right: none;
+}
+
+.ursa-star-number {
+    color: var(--starlight);
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    padding-top: 5px;
+}
+
+.ursa-star-item h4 {
+    color: var(--moonlight);
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin: 0 0 9px;
+}
+
+.ursa-star-item p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.ursa-note {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 55px;
+    align-items: center;
+    margin-top: 90px;
+    padding: 30px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.ursa-note h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 29px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 0;
+}
+
+.ursa-note > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* Ursa Major — responsive */
+
+@media (max-width: 991px) {
+    .ursa-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .ursa-feature-note {
+        max-width: 650px;
+    }
+
+    .ursa-star-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ursa-star-item:nth-child(4n) {
+        border-right: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .ursa-star-item:nth-child(2n) {
+        border-right: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .ursa-heading h2 {
+        font-size: 53px;
+    }
+
+    .ursa-feature-image {
+        height: 300px;
+    }
+
+    .ursa-feature-note {
+        padding-left: 20px;
+    }
+
+    .ursa-star-map {
+        margin-top: 75px;
+    }
+
+    .ursa-star-list {
+        grid-template-columns: 1fr;
+    }
+
+    .ursa-star-item,
+    .ursa-star-item:nth-child(4n) {
+        border-right: none;
+    }
+
+    .ursa-note {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 70px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — SCORPIUS
+========================================= */
+
+.scorpius-section {
+    background: var(--midnight);
+}
+
+.scorpius-intro {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 65px;
+    align-items: end;
+    margin-bottom: 50px;
+}
+
+.scorpius-intro h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 68px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 12px 0 0;
+}
+
+.scorpius-intro > p {
+    max-width: 440px;
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0 0 8px;
+}
+
+.scorpius-feature {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.scorpius-image {
+    height: 490px;
+    overflow: hidden;
+}
+
+.scorpius-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.scorpius-image:hover img {
+    transform: scale(1.035);
+}
+
+.scorpius-story {
+    max-width: 430px;
+}
+
+.scorpius-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 43px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 18px 0;
+}
+
+.scorpius-story > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.scorpius-highlight {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    padding-top: 20px;
+    margin-top: 28px;
+}
+
+.scorpius-lower {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 75px;
+    margin-top: 105px;
+}
+
+.scorpius-stars h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 16px 0 30px;
+}
+
+.scorpius-star-row {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 25px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.scorpius-star-row:last-child {
+    border-bottom: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.scorpius-star-row h4 {
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 0 0 6px;
+}
+
+.scorpius-star-row span {
+    font-family: "Space Mono", monospace;
+    font-size: 9px;
+    color: var(--starlight);
+}
+
+.scorpius-star-row p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.scorpius-observe {
+    align-self: start;
+    padding: 32px;
+    border: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.scorpius-observe h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 18px 0;
+}
+
+.scorpius-observe p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.scorpius-note {
+    max-width: 850px;
+    margin: 100px auto 0;
+    padding: 28px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+    text-align: center;
+}
+
+.scorpius-note p {
+    font-family: "DM Serif Display", serif;
+    font-size: 23px;
+    line-height: 1.6;
+    color: var(--moonlight);
+    margin: 18px 0 0;
+}
+
+/* Scorpius — responsive */
+
+@media (max-width: 991px) {
+    .scorpius-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .scorpius-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .scorpius-story {
+        max-width: 650px;
+    }
+
+    .scorpius-lower {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+}
+
+@media (max-width: 767px) {
+    .scorpius-intro h2 {
+        font-size: 53px;
+    }
+
+    .scorpius-image {
+        height: 300px;
+    }
+
+    .scorpius-lower {
+        margin-top: 75px;
+    }
+
+    .scorpius-star-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .scorpius-observe {
+        padding: 25px;
+    }
+
+    .scorpius-note {
+        margin-top: 75px;
+    }
+
+    .scorpius-note p {
+        font-size: 20px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — SAGITTARIUS
+========================================= */
+
+.sagittarius-section {
+    background: var(--deep-space);
+}
+
+.sagittarius-heading {
+    max-width: 800px;
+    margin-bottom: 55px;
+}
+
+.sagittarius-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 68px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 12px 0;
+}
+
+.sagittarius-heading > p {
+    max-width: 600px;
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.sagittarius-feature {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.sagittarius-story {
+    max-width: 450px;
+}
+
+.sagittarius-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--moonlight);
+    margin: 20px 0;
+}
+
+.sagittarius-story > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.sagittarius-image {
+    height: 480px;
+    overflow: hidden;
+}
+
+.sagittarius-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.sagittarius-image:hover img {
+    transform: scale(1.035);
+}
+
+.sagittarius-facts {
+    display: grid;
+    gap: 16px;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    padding-top: 22px;
+    margin-top: 28px;
+}
+
+.sagittarius-facts > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sagittarius-stars {
+    margin-top: 110px;
+}
+
+.sagittarius-stars-heading {
+    margin-bottom: 35px;
+}
+
+.sagittarius-stars-heading h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 0;
+}
+
+.sagittarius-star-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.sagittarius-star {
+    padding: 25px 22px;
+    border-right: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.sagittarius-star:first-child {
+    padding-left: 0;
+}
+
+.sagittarius-star:last-child {
+    border-right: none;
+}
+
+.sagittarius-star-number {
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    color: var(--starlight);
+}
+
+.sagittarius-star h4 {
+    font-family: "DM Serif Display", serif;
+    font-size: 21px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 17px 0 12px;
+}
+
+.sagittarius-star p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.sagittarius-note {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 55px;
+    align-items: center;
+    margin-top: 110px;
+}
+
+.sagittarius-note-image {
+    height: 360px;
+    overflow: hidden;
+}
+
+.sagittarius-note-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.sagittarius-note-image:hover img {
+    transform: scale(1.035);
+}
+
+.sagittarius-note-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 35px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 18px 0;
+}
+
+.sagittarius-note-story p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.sagittarius-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.4);
+    color: var(--starlight);
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    text-decoration: none;
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.sagittarius-link:hover {
+    gap: 21px;
+    color: var(--moonlight);
+}
+
+/* Sagittarius — responsive */
+
+@media (max-width: 991px) {
+    .sagittarius-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .sagittarius-story {
+        max-width: 650px;
+    }
+
+    .sagittarius-star-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sagittarius-star:nth-child(2) {
+        border-right: none;
+    }
+
+    .sagittarius-star:nth-child(3),
+    .sagittarius-star:nth-child(4) {
+        border-top: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .sagittarius-note {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 767px) {
+    .sagittarius-heading h2 {
+        font-size: 53px;
+    }
+
+    .sagittarius-image {
+        height: 300px;
+    }
+
+    .sagittarius-stars {
+        margin-top: 75px;
+    }
+
+    .sagittarius-star-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sagittarius-star,
+    .sagittarius-star:first-child {
+        padding: 22px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+    }
+
+    .sagittarius-star:last-child {
+        border-bottom: none;
+    }
+
+    .sagittarius-note {
+        margin-top: 75px;
+    }
+
+    .sagittarius-note-image {
+        height: 280px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — CRUX
+========================================= */
+
+.crux-section {
+    background: var(--midnight);
+}
+
+.crux-heading {
+    max-width: 760px;
+    margin-bottom: 55px;
+}
+
+.crux-heading h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 68px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 12px 0;
+}
+
+.crux-heading > p {
+    max-width: 590px;
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.crux-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.crux-image {
+    height: 470px;
+    overflow: hidden;
+}
+
+.crux-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.crux-image:hover img {
+    transform: scale(1.035);
+}
+
+.crux-story {
+    max-width: 430px;
+}
+
+.crux-story h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--moonlight);
+    margin: 20px 0;
+}
+
+.crux-story > p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.crux-fact {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 17px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.crux-fact:last-child {
+    border-bottom: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.crux-stars {
+    margin-top: 115px;
+}
+
+.crux-stars-heading {
+    max-width: 560px;
+    margin-bottom: 35px;
+}
+
+.crux-stars-heading h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 37px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 15px 0 10px;
+}
+
+.crux-stars-heading p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.crux-star-list {
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.crux-star {
+    display: grid;
+    grid-template-columns: 55px 1fr 1.2fr;
+    align-items: center;
+    gap: 25px;
+    padding: 23px 10px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.crux-star-letter {
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    color: var(--starlight);
+}
+
+.crux-star h4 {
+    font-family: "DM Serif Display", serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 0 0 5px;
+}
+
+.crux-star div span {
+    font-family: "Space Mono", monospace;
+    font-size: 9px;
+    color: var(--mist);
+}
+
+.crux-star > p {
+    color: var(--mist);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.crux-navigation {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 65px;
+    align-items: center;
+    margin-top: 115px;
+    padding: 45px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
+}
+
+.crux-navigation-copy {
+    max-width: 520px;
+}
+
+.crux-navigation-copy h3 {
+    font-family: "DM Serif Display", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--moonlight);
+    margin: 17px 0;
+}
+
+.crux-navigation-copy p {
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.crux-navigation-visual {
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(
+            circle,
+            rgba(129, 117, 201, 0.12),
+            transparent 68%
+        );
+}
+
+.crux-compass-mark {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.crux-compass-star {
+    color: var(--starlight);
+    font-size: 30px;
+}
+
+.crux-compass-label,
+.crux-compass-caption {
+    font-family: "Space Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--mist);
+}
+
+.crux-compass-line {
+    width: 1px;
+    height: 75px;
+    background: linear-gradient(
+        to bottom,
+        var(--starlight),
+        rgba(217, 197, 143, 0.15)
+    );
+}
+
+.crux-compass-cross {
+    color: var(--starlight);
+    font-size: 38px;
+}
+
+/* Crux — responsive */
+
+@media (max-width: 991px) {
+    .crux-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .crux-story {
+        max-width: 650px;
+    }
+
+    .crux-navigation {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 767px) {
+    .crux-heading h2 {
+        font-size: 53px;
+    }
+
+    .crux-image {
+        height: 300px;
+    }
+
+    .crux-stars {
+        margin-top: 75px;
+    }
+
+    .crux-star {
+        grid-template-columns: 35px 1fr;
+        gap: 15px;
+    }
+
+    .crux-star > p {
+        grid-column: 2;
+    }
+
+    .crux-navigation {
+        margin-top: 75px;
+        padding: 35px 0;
+    }
+
+    .crux-navigation-visual {
+        min-height: 230px;
+    }
+}
+
+/* =========================================
+   CONSTELLATIONS — CLOSING
+========================================= */
+
+.constellation-closing {
+    position: relative;
+    overflow: hidden;
+    padding: 120px 0;
+    background:
+        radial-gradient(
+            ellipse at 85% 50%,
+            rgba(129, 117, 201, 0.13),
+            transparent 45%
+        ),
+        var(--deep-space);
+    border-top: 1px solid rgba(232, 234, 242, 0.12);
+}
+
+.constellation-closing-content {
+    max-width: 750px;
+}
+
+.constellation-closing-content h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--moonlight);
+    margin: 22px 0;
+}
+
+.constellation-closing-content > p {
+    max-width: 610px;
+    color: var(--mist);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.constellation-closing-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.45);
+    color: var(--starlight);
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    text-decoration: none;
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.constellation-closing-link:hover {
+    gap: 23px;
+    color: var(--moonlight);
+}
+
+.constellation-closing-mark {
+    position: absolute;
+    right: 12%;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    color: var(--starlight);
+    opacity: 0.55;
+}
+
+.constellation-closing-mark > span:first-child {
+    font-size: 35px;
+}
+
+.constellation-closing-mark > span:last-child {
+    font-size: 25px;
+}
+
+.closing-mark-line {
+    width: 1px;
+    height: 100px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--starlight),
+        transparent
+    );
+}
+
+@media (max-width: 767px) {
+    .constellation-closing {
+        padding: 85px 0;
+    }
+
+    .constellation-closing-mark {
+        right: 7%;
+        opacity: 0.25;
+    }
+
+    .constellation-closing-content {
+        position: relative;
+        z-index: 1;
+    }
+}
