@@ -6077,3 +6077,21 @@ p {
     object-position: center 50%;
     transform: none;
 }
+
+
+/* =========================================
+   DEEP SPACE — CONSISTENT PAGE GUTTERS
+========================================= */
+
+.deep-intro,
+.deep-section {
+    padding-left: max(20px, calc((100% - var(--page-width)) / 2));
+    padding-right: max(20px, calc((100% - var(--page-width)) / 2));
+}
+
+/* Prevent double spacing in the Star Clusters section */
+.deep-section > .container {
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+}
