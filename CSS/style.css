@@ -6095,3 +6095,114 @@ p {
     padding-left: 0;
     padding-right: 0;
 }
+
+/* =========================================
+   HOME — INTRODUCTION LAYOUT
+   Text first, image underneath
+========================================= */
+
+.home-hero {
+    display: block;
+    min-height: auto;
+    height: auto;
+    max-height: none;
+    padding: 95px 0 110px;
+    overflow: visible;
+}
+
+.home-hero-overlay {
+    display: none;
+}
+
+.home-hero-content {
+    position: static;
+    height: auto;
+    min-height: 0;
+    display: block;
+    padding: 0;
+}
+
+.home-hero-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 35px;
+    margin-bottom: 22px;
+}
+
+.home-hero-title {
+    max-width: 950px;
+    padding: 0;
+    margin-bottom: 55px;
+}
+
+.home-hero-title h1 {
+    font-size: clamp(3.25rem, 7vw, 5.4rem);
+    line-height: 1.08;
+    margin: 20px 0 25px;
+}
+
+.home-hero-title p {
+    max-width: 650px;
+    font-size: 0.9rem;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.home-hero-image {
+    position: relative;
+    inset: auto;
+    z-index: auto;
+    width: 100%;
+    height: 520px;
+    margin: 0;
+    overflow: hidden;
+}
+
+.home-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.home-hero-image:hover img {
+    transform: scale(1.025);
+}
+
+/* Home introduction — Responsive */
+
+@media (max-width: 991px) {
+    .home-hero-image {
+        height: 420px;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-hero {
+        padding: 75px 0 80px;
+    }
+
+    .home-hero-top {
+        gap: 25px;
+    }
+
+    .home-hero-title {
+        margin-bottom: 40px;
+    }
+
+    .home-hero-title h1 {
+        font-size: clamp(2.8rem, 10vw, 4.2rem);
+    }
+
+    .home-hero-title p {
+        font-size: 0.9rem;
+    }
+
+    .home-hero-image {
+        height: 340px;
+    }
+}
