@@ -954,11 +954,18 @@
 
 .wd-discovery {
     padding: 110px 0;
-    background: var(--midnight);
+    background: var(--deep-space);
 }
 
 .wd-heading {
     margin-bottom: 55px;
+}
+
+.wd-heading .section-number {
+    display: block;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.16);
 }
 
 .wd-heading h2 {
@@ -1102,7 +1109,7 @@
 
 .discoveries-closing {
     padding: 120px 0 100px;
-    background: var(--deep-space);
+    background: var(--midnight);
     border-top: 1px solid rgba(232, 234, 242, 0.1);
 }
 

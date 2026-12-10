@@ -3,32 +3,51 @@
 ========================================= */
 
 .solar-intro {
-    padding-top: 100px;
-    padding-bottom: 100px;
+    padding-top: 105px;
+    padding-bottom: 110px;
 }
 
 .solar-intro-heading {
-    max-width: 950px;
-    margin-bottom: 65px;
+    margin-bottom: 55px;
+}
+
+.solar-intro-heading-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.14);
+}
+
+.solar-intro-heading-main {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 70px;
+    align-items: end;
+    padding-top: 45px;
 }
 
 .solar-intro-heading h1 {
-    margin-top: 25px;
-    margin-bottom: 28px;
-    letter-spacing: -0.035em;
+    max-width: 850px;
+    margin: 0;
+    letter-spacing: -0.045em;
 }
 
 .solar-intro-heading p {
-    max-width: 650px;
+    max-width: 510px;
+    margin: 0 0 8px auto;
+    line-height: 1.9;
 }
 
 .solar-intro-image {
-    margin: 0 0 65px;
+    margin: 0 0 55px;
 }
 
 .solar-intro-image img {
+    display: block;
     width: 100%;
-    height: 520px;
+    height: 560px;
     object-fit: cover;
     object-position: center;
 }
@@ -40,7 +59,13 @@
     align-items: start;
 }
 
+.solar-intro-note {
+    padding-top: 20px;
+    border-top: 1px solid rgba(232, 234, 242, 0.14);
+}
+
 .solar-intro-note p {
+    max-width: 390px;
     margin-top: 20px;
     font-size: 0.92rem;
     line-height: 1.9;
@@ -51,17 +76,17 @@
 }
 
 .solar-perspective {
-    max-width: 700px;
-    margin-top: 90px;
+    max-width: 760px;
+    margin-top: 85px;
     margin-left: auto;
-    padding-left: 30px;
+    padding: 5px 0 5px 30px;
     border-left: 1px solid var(--nebula);
 }
 
 .solar-perspective p {
     margin-top: 18px;
     font-family: var(--font-heading);
-    font-size: 1.45rem;
+    font-size: 1.4rem;
     line-height: 1.6;
     color: var(--moonlight);
 }
@@ -72,13 +97,28 @@
 
 @media (max-width: 991px) {
 
+    .solar-intro-heading-main {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 35px;
+    }
+
+    .solar-intro-heading p {
+        max-width: 650px;
+        margin: 0;
+    }
+
     .solar-intro-bottom {
         grid-template-columns: 1fr;
         gap: 35px;
     }
 
+    .solar-intro-note p {
+        max-width: 650px;
+    }
+
     .solar-intro-image img {
-        height: 420px;
+        height: 440px;
     }
 
 }
@@ -87,11 +127,23 @@
 
     .solar-intro {
         padding-top: 70px;
-        padding-bottom: 70px;
+        padding-bottom: 75px;
     }
 
     .solar-intro-heading {
-        margin-bottom: 40px;
+        margin-bottom: 38px;
+    }
+
+    .solar-intro-heading-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        padding-bottom: 15px;
+    }
+
+    .solar-intro-heading-main {
+        gap: 20px;
+        padding-top: 30px;
     }
 
     .solar-intro-heading h1 {
@@ -99,11 +151,15 @@
     }
 
     .solar-intro-image {
-        margin-bottom: 40px;
+        margin-bottom: 38px;
     }
 
     .solar-intro-image img {
-        height: 280px;
+        height: 290px;
+    }
+
+    .solar-intro-note {
+        padding-top: 17px;
     }
 
     .solar-perspective {
@@ -334,8 +390,9 @@
     height: 460px;
 }
 
+/**/
 .planet-earth .planet-story h3 {
-    color: var(--starlight);
+    color: var(--moonlight);
 }
 
 .planet-transition {
@@ -825,6 +882,12 @@
 /* ========================================
    SOLAR SYSTEM — CLOSING NOTE
 ======================================== */
+.solar-closing .section-number {
+    display: block;
+    padding-bottom: 18px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.16);
+}
 
 .solar-closing {
     display: grid;
@@ -895,5 +958,410 @@
 
     .closing-image {
         aspect-ratio: 16 / 10;
+    }
+}
+
+/* =====================================================
+   SOLAR SYSTEM — EDITORIAL REFINEMENT
+   Visual alignment with the Discoveries page.
+   Content and image sizing remain unchanged.
+===================================================== */
+
+/* Section rhythm and alternating page tones */
+
+#the-sun {
+    background: var(--deep-space);
+}
+
+#inner-planets {
+    background: var(--midnight);
+}
+
+#outer-planets {
+    background: var(--deep-space);
+}
+
+#dwarf-planets {
+    background: var(--midnight);
+}
+
+#moons {
+    background: var(--deep-space);
+}
+
+.solar-section {
+    padding-top: 110px;
+    padding-bottom: 110px;
+    border-top: 1px solid rgba(232, 234, 242, 0.09);
+}
+
+/* Shared section-number treatment */
+
+.sun-heading > .section-number,
+.planet-section-heading > .section-number,
+.section-heading > .section-number,
+.ice-giants-heading > .section-number,
+.dwarf-gallery-heading > .section-number {
+    display: block;
+    padding-bottom: 18px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.16);
+}
+
+/* Main section headings */
+
+.sun-heading,
+.planet-section-heading,
+.section-heading {
+    max-width: 780px;
+    margin-bottom: 60px;
+}
+
+.sun-heading h2,
+.planet-section-heading h2,
+.section-heading h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--moonlight);
+}
+
+.sun-subtitle {
+    max-width: 620px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.9;
+    color: var(--mist);
+}
+
+/* Section storytelling and body copy */
+
+.sun-story p,
+.sun-activity-content p,
+.planet-story p,
+.giant-story p,
+.ice-giant p,
+.dwarf-story p,
+.dwarf-gallery-item p,
+.moon-content p {
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.95;
+}
+
+.sun-story p {
+    margin-top: 18px;
+}
+
+/**/
+.sun-story h3,
+.sun-activity-heading h3,
+.planet-story h3,
+.giant-story h3,
+.ice-giant h3,
+.dwarf-story h3,
+.dwarf-gallery-item h3,
+.moon-content h3,
+.ice-giants-heading h3,
+.dwarf-gallery-heading h3 {
+    color: var(--moonlight);
+    font-family: var(--font-heading);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Planet and object headings */
+
+.planet-story h3,
+.giant-story h3 {
+    font-size: clamp(2.5rem, 4vw, 3.6rem);
+    letter-spacing: -0.025em;
+}
+
+.ice-giants-heading {
+    max-width: 760px;
+    margin: 25px 0 55px;
+    padding-top: 35px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.ice-giants-heading h3 {
+    margin: 0 0 16px;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+}
+
+.ice-giants-heading p {
+    max-width: 620px;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.95;
+}
+
+.ice-giant h3 {
+    font-size: 2.35rem;
+}
+
+/* Dwarf planets */
+
+.dwarf-gallery-heading {
+    margin: 95px 0 35px;
+    padding: 35px 0 20px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+    border-bottom: 0;
+}
+
+.dwarf-gallery-heading h3 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.dwarf-gallery-heading p {
+    max-width: 650px;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+.dwarf-story h3,
+.dwarf-gallery-item h3 {
+    font-size: 2.15rem;
+}
+
+.dwarf-meta,
+.moon-detail,
+.closing-link {
+    font-family: var(--font-label);
+}
+
+/* Selected moons */
+
+.moon-list {
+    margin-top: 3.5rem;
+}
+
+.moon-row {
+    gap: 3.75rem;
+    padding: 2.7rem 0;
+    border-color: rgba(232, 234, 242, 0.15);
+}
+
+.moon-row:first-child {
+    border-top-color: rgba(232, 234, 242, 0.15);
+}
+
+.moon-content h3 {
+    font-size: 2.2rem;
+    letter-spacing: -0.02em;
+}
+
+/* Fact strips: quiet, consistent editorial details */
+
+.sun-facts,
+.planet-facts,
+.ice-giant .planet-facts {
+    border-color: rgba(232, 234, 242, 0.15);
+}
+
+.planet-facts span {
+    color: var(--mist);
+    font-family: var(--font-label);
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.planet-facts strong {
+    color: var(--moonlight);
+    font-size: 1.2rem;
+}
+
+/* Transitions and closing statement */
+
+.planet-transition {
+    margin-top: 35px;
+    padding-top: 35px;
+    border-top-color: rgba(232, 234, 242, 0.16);
+}
+
+.planet-transition p {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.7;
+}
+
+.solar-closing {
+    background: var(--midnight);
+    padding-top: 115px;
+    padding-bottom: 105px;
+    border-top: 1px solid rgba(232, 234, 242, 0.1);
+}
+
+.closing-content h2 {
+    font-size: clamp(3rem, 6vw, 4.8rem);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+}
+
+.closing-content p {
+    font-size: 0.92rem;
+    line-height: 1.95;
+}
+
+.closing-link {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+}
+
+/* Introductory rhythm */
+
+.solar-intro {
+    background: var(--midnight);
+    padding-top: 105px;
+    padding-bottom: 110px;
+}
+
+.solar-intro-heading-top {
+    border-bottom-color: rgba(232, 234, 242, 0.16);
+}
+
+.solar-intro-heading h1 {
+    font-size: clamp(3.4rem, 7vw, 6rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+.solar-intro-heading p,
+.solar-intro-note p {
+    color: var(--mist);
+    font-size: 0.92rem;
+    line-height: 1.95;
+}
+
+.solar-intro-note {
+    border-top-color: rgba(232, 234, 242, 0.16);
+}
+
+.solar-perspective {
+    border-left-color: var(--nebula);
+}
+
+.solar-perspective p {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.7;
+}
+
+/* Tablet adjustments */
+
+@media (max-width: 991px) {
+    .solar-section {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .sun-heading,
+    .planet-section-heading,
+    .section-heading {
+        margin-bottom: 50px;
+    }
+
+    .solar-closing {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .dwarf-gallery-heading {
+        margin-top: 75px;
+    }
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 767px) {
+    .solar-section {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    .sun-heading,
+    .planet-section-heading,
+    .section-heading {
+        margin-bottom: 38px;
+    }
+
+    .sun-heading > .section-number,
+    .planet-section-heading > .section-number,
+    .section-heading > .section-number,
+    .ice-giants-heading > .section-number,
+    .dwarf-gallery-heading > .section-number {
+        padding-bottom: 14px;
+        margin-bottom: 20px;
+    }
+
+    .sun-heading h2,
+    .planet-section-heading h2,
+    .section-heading h2 {
+        font-size: clamp(2.65rem, 11vw, 3.6rem);
+    }
+
+    .sun-subtitle {
+        font-size: 0.94rem;
+    }
+
+    .sun-story p,
+    .sun-activity-content p,
+    .planet-story p,
+    .giant-story p,
+    .ice-giant p,
+    .dwarf-story p,
+    .dwarf-gallery-item p,
+    .moon-content p {
+        font-size: 0.88rem;
+        line-height: 1.9;
+    }
+
+    .ice-giants-heading {
+        margin-top: 15px;
+        margin-bottom: 38px;
+        padding-top: 28px;
+    }
+
+    .ice-giants-heading h3 {
+        font-size: 2.25rem;
+    }
+
+    .dwarf-gallery-heading {
+        margin-top: 65px;
+        margin-bottom: 28px;
+        padding-top: 28px;
+    }
+
+    .dwarf-gallery-heading h3 {
+        font-size: 2.2rem;
+    }
+
+    .moon-row {
+        gap: 1.4rem;
+        padding: 1.8rem 0;
+    }
+
+    .moon-content h3 {
+        font-size: 1.95rem;
+    }
+
+    .planet-transition {
+        margin-top: 15px;
+        padding-top: 28px;
+    }
+
+    .solar-closing {
+        padding-top: 75px;
+        padding-bottom: 70px;
+    }
+
+    .closing-content h2 {
+        font-size: clamp(2.7rem, 11vw, 3.7rem);
     }
 }
