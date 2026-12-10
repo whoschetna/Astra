@@ -1,0 +1,899 @@
+/* =========================================
+   SOLAR SYSTEM — INTRODUCTION
+========================================= */
+
+.solar-intro {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.solar-intro-heading {
+    max-width: 950px;
+    margin-bottom: 65px;
+}
+
+.solar-intro-heading h1 {
+    margin-top: 25px;
+    margin-bottom: 28px;
+    letter-spacing: -0.035em;
+}
+
+.solar-intro-heading p {
+    max-width: 650px;
+}
+
+.solar-intro-image {
+    margin: 0 0 65px;
+}
+
+.solar-intro-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.solar-intro-bottom {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.solar-intro-note p {
+    margin-top: 20px;
+    font-size: 0.92rem;
+    line-height: 1.9;
+}
+
+.solar-intro-bottom .fact-strip {
+    margin-top: 0;
+}
+
+.solar-perspective {
+    max-width: 700px;
+    margin-top: 90px;
+    margin-left: auto;
+    padding-left: 30px;
+    border-left: 1px solid var(--nebula);
+}
+
+.solar-perspective p {
+    margin-top: 18px;
+    font-family: var(--font-heading);
+    font-size: 1.45rem;
+    line-height: 1.6;
+    color: var(--moonlight);
+}
+
+/* =========================================
+   SOLAR SYSTEM — INTRODUCTION RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .solar-intro-bottom {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .solar-intro-image img {
+        height: 420px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .solar-intro {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .solar-intro-heading {
+        margin-bottom: 40px;
+    }
+
+    .solar-intro-heading h1 {
+        font-size: clamp(2.8rem, 12vw, 4rem);
+    }
+
+    .solar-intro-image {
+        margin-bottom: 40px;
+    }
+
+    .solar-intro-image img {
+        height: 280px;
+    }
+
+    .solar-perspective {
+        margin-top: 55px;
+        padding-left: 20px;
+    }
+
+    .solar-perspective p {
+        font-size: 1.2rem;
+    }
+
+}
+
+/* =========================================
+   SOLAR SYSTEM — THE SUN
+========================================= */
+
+.sun-heading {
+    margin-bottom: 55px;
+}
+
+.sun-heading h2 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.sun-subtitle {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    color: var(--mist);
+}
+
+.sun-feature {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.sun-image {
+    margin: 0;
+    overflow: hidden;
+}
+
+.sun-image img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.sun-image:hover img {
+    transform: scale(1.035);
+}
+
+.sun-story {
+    padding: 20px 0;
+}
+
+.sun-story p {
+    margin-top: 22px;
+    font-size: 0.94rem;
+    line-height: 1.95;
+}
+
+.sun-facts {
+    margin-top: 65px;
+}
+
+.sun-activity {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+    margin-top: 95px;
+    padding-top: 45px;
+    border-top: 1px solid rgba(232, 234, 242, 0.12);
+}
+
+.sun-activity-heading h3 {
+    margin-top: 20px;
+}
+
+.sun-activity-content p {
+    font-size: 0.93rem;
+    line-height: 1.9;
+}
+
+.sun-activity-content p + p {
+    margin-top: 20px;
+}
+
+/* =========================================
+   SOLAR SYSTEM — THE SUN RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .sun-feature {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .sun-image img {
+        height: 420px;
+    }
+
+    .sun-activity {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 70px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .sun-heading {
+        margin-bottom: 35px;
+    }
+
+    .sun-image img {
+        height: 290px;
+    }
+
+    .sun-story {
+        padding: 10px 0;
+    }
+
+    .sun-facts {
+        margin-top: 35px;
+    }
+
+    .sun-activity {
+        margin-top: 55px;
+        padding-top: 30px;
+    }
+
+}
+
+/* =========================================
+   SOLAR SYSTEM — INNER PLANETS
+========================================= */
+
+.planet-section-heading {
+    max-width: 750px;
+    margin-bottom: 85px;
+}
+
+.planet-section-heading h2 {
+    margin-top: 22px;
+    margin-bottom: 25px;
+}
+
+.planet-row {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 75px;
+    align-items: center;
+    margin-bottom: 110px;
+}
+
+.planet-row:nth-of-type(even) {
+    grid-template-columns: 0.95fr 1.05fr;
+}
+
+.planet-row:nth-of-type(even) .planet-image {
+    order: 2;
+}
+
+.planet-image {
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--deep-space);
+}
+
+.planet-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.planet-image:hover img {
+    transform: scale(1.025);
+}
+
+.planet-story h3 {
+    margin-top: 17px;
+    margin-bottom: 22px;
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+}
+
+.planet-story p {
+    font-size: 0.92rem;
+    line-height: 1.9;
+}
+
+.planet-facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 25px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(232, 234, 242, 0.14);
+}
+
+.planet-facts div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.planet-facts span {
+    color: var(--mist);
+    font-family: var(--font-label);
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+}
+
+.planet-facts strong {
+    color: var(--moonlight);
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 400;
+}
+
+.planet-earth .planet-image img {
+    height: 460px;
+}
+
+.planet-earth .planet-story h3 {
+    color: var(--starlight);
+}
+
+.planet-transition {
+    max-width: 720px;
+    margin: 20px auto 0;
+    padding: 40px 0 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.14);
+    text-align: center;
+}
+
+.planet-transition p {
+    margin-top: 20px;
+    font-family: var(--font-heading);
+    font-size: 1.45rem;
+    line-height: 1.65;
+    color: var(--moonlight);
+}
+
+/* =========================================
+   INNER PLANETS — RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .planet-row,
+    .planet-row:nth-of-type(even) {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .planet-row:nth-of-type(even) .planet-image {
+        order: 0;
+    }
+
+    .planet-image img,
+    .planet-earth .planet-image img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .planet-section-heading {
+        margin-bottom: 55px;
+    }
+
+    .planet-row,
+    .planet-row:nth-of-type(even) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 75px;
+    }
+
+    .planet-image img,
+    .planet-earth .planet-image img {
+        height: 300px;
+    }
+
+    .planet-story h3 {
+        font-size: 2.5rem;
+    }
+
+    .planet-transition {
+        padding-top: 30px;
+    }
+
+    .planet-transition p {
+        font-size: 1.2rem;
+    }
+
+}
+
+/* =========================================
+   SOLAR SYSTEM — OUTER PLANETS
+========================================= */
+
+.giant-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 70px;
+    align-items: center;
+    margin-bottom: 115px;
+}
+
+.giant-image {
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--deep-space);
+}
+
+.giant-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.giant-image:hover img {
+    transform: scale(1.025);
+}
+
+.giant-story h3 {
+    margin-top: 18px;
+    margin-bottom: 22px;
+    font-size: clamp(2.5rem, 4vw, 3.7rem);
+}
+
+.giant-story p {
+    font-size: 0.93rem;
+    line-height: 1.9;
+}
+
+.giant-feature-reverse {
+    grid-template-columns: 0.85fr 1.15fr;
+}
+
+.giant-feature-reverse .giant-image {
+    order: 2;
+}
+
+.ice-giants-heading {
+    max-width: 700px;
+    margin: 20px 0 55px;
+    padding-top: 45px;
+    border-top: 1px solid rgba(232, 234, 242, 0.14);
+}
+
+.ice-giants-heading h3 {
+    margin-top: 18px;
+    margin-bottom: 20px;
+}
+
+.ice-giants-heading p {
+    max-width: 620px;
+    font-size: 0.94rem;
+    line-height: 1.9;
+}
+
+.ice-giants-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 75px;
+}
+
+.ice-giant-image {
+    margin-bottom: 28px;
+    overflow: hidden;
+    background-color: var(--deep-space);
+}
+
+.ice-giant-image img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.ice-giant-image:hover img {
+    transform: scale(1.025);
+}
+
+.ice-giant h3 {
+    margin-top: 15px;
+    margin-bottom: 18px;
+    font-size: 2.7rem;
+}
+
+.ice-giant p {
+    font-size: 0.91rem;
+    line-height: 1.9;
+}
+
+.ice-giant .planet-facts {
+    margin-top: 25px;
+}
+
+/* =========================================
+   OUTER PLANETS — RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .giant-feature,
+    .giant-feature-reverse {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .giant-feature-reverse .giant-image {
+        order: 0;
+    }
+
+    .giant-image img {
+        height: 370px;
+    }
+
+    .ice-giants-grid {
+        gap: 35px;
+    }
+
+    .ice-giant-image img {
+        height: 280px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .giant-feature,
+    .giant-feature-reverse {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 80px;
+    }
+
+    .giant-image img {
+        height: 300px;
+    }
+
+    .giant-story h3 {
+        font-size: 2.8rem;
+    }
+
+    .ice-giants-heading {
+        margin-bottom: 40px;
+        padding-top: 30px;
+    }
+
+    .ice-giants-grid {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .ice-giant-image img {
+        height: 300px;
+    }
+
+}
+
+/* ========================================
+   DWARF PLANETS
+======================================== */
+
+.dwarf-feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    margin-top: 4rem;
+}
+
+.dwarf-feature {
+    min-width: 0;
+}
+
+.dwarf-image {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+}
+
+.dwarf-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dwarf-story {
+    padding-top: 1.8rem;
+    max-width: 520px;
+}
+
+.dwarf-story h3,
+.dwarf-gallery-item h3 {
+    font-family: var(--font-heading);
+    color: var(--moonlight);
+    font-size: 2.2rem;
+    margin: 0.7rem 0 1rem;
+}
+
+.dwarf-story p,
+.dwarf-gallery-item p {
+    color: var(--mist);
+    line-height: 1.8;
+}
+
+.dwarf-fact {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.12);
+    color: var(--mist);
+    font-size: 0.9rem;
+}
+
+.dwarf-fact strong {
+    color: var(--moonlight);
+    font-weight: 500;
+}
+
+.dwarf-gallery-heading {
+    margin: 7rem 0 2rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.dwarf-gallery-heading p {
+    color: var(--mist);
+    margin-top: 0.6rem;
+}
+
+.dwarf-gallery {
+    display: grid;
+    grid-template-columns: 1.15fr 0.9fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.dwarf-gallery-item:nth-child(2) {
+    margin-top: 3.5rem;
+}
+
+.dwarf-gallery-item:nth-child(3) {
+    margin-top: 1.5rem;
+}
+
+.dwarf-gallery-item .image-frame {
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+}
+
+.dwarf-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dwarf-gallery-item h3 {
+    font-size: 1.7rem;
+    margin-top: 1.4rem;
+}
+
+.dwarf-meta {
+    display: block;
+    color: var(--mist);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    line-height: 1.7;
+    margin-top: 1.2rem;
+}
+
+.dwarf-note {
+    max-width: 720px;
+    margin: 5rem auto 0;
+    text-align: center;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+/* Dwarf planets responsive layout */
+
+@media (max-width: 768px) {
+    .dwarf-feature-grid {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+    }
+
+    .dwarf-gallery {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .dwarf-gallery-item:nth-child(2),
+    .dwarf-gallery-item:nth-child(3) {
+        margin-top: 0;
+    }
+
+    .dwarf-gallery-item .image-frame {
+        aspect-ratio: 16 / 10;
+    }
+
+    .dwarf-gallery-heading {
+        margin-top: 5rem;
+    }
+
+    .dwarf-note {
+        margin-top: 3.5rem;
+    }
+}
+
+/* ========================================
+   SELECTED MOONS
+======================================== */
+
+.moon-list {
+    margin-top: 4rem;
+}
+
+.moon-row {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.75fr) 1.25fr;
+    gap: 3.5rem;
+    align-items: center;
+    padding: 2.5rem 0;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.moon-row:first-child {
+    border-top: 1px solid rgba(232, 234, 242, 0.13);
+}
+
+.moon-image {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+}
+
+.moon-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.moon-row:hover .moon-image img {
+    transform: scale(1.035);
+}
+
+.moon-content {
+    max-width: 650px;
+}
+
+.moon-content h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--moonlight);
+    margin: 0.6rem 0 0.8rem;
+}
+
+.moon-content p {
+    color: var(--mist);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.moon-detail {
+    display: inline-block;
+    color: var(--starlight);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.03em;
+    margin-top: 0.4rem;
+}
+
+.moon-note {
+    max-width: 720px;
+    margin: 4rem auto 0;
+    text-align: center;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+/* Moons responsive layout */
+
+@media (max-width: 768px) {
+    .moon-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 2rem 0;
+    }
+
+    .moon-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .moon-content h3 {
+        font-size: 1.8rem;
+    }
+
+    .moon-note {
+        margin-top: 3rem;
+    }
+}
+
+/* ========================================
+   SOLAR SYSTEM — CLOSING NOTE
+======================================== */
+
+.solar-closing {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    padding: 100px 0;
+}
+
+.closing-image {
+    overflow: hidden;
+    aspect-ratio: 5 / 4;
+}
+
+.closing-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.closing-image:hover img {
+    transform: scale(1.035);
+}
+
+.closing-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.4rem, 4vw, 3.8rem);
+    line-height: 1.15;
+    color: var(--moonlight);
+    margin: 1.5rem 0;
+}
+
+.closing-content p {
+    color: var(--mist);
+    line-height: 1.9;
+    max-width: 520px;
+}
+
+.closing-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 2rem;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--starlight);
+    color: var(--starlight);
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.closing-link:hover {
+    gap: 22px;
+    color: var(--moonlight);
+}
+
+/* Closing note responsive layout */
+
+@media (max-width: 768px) {
+    .solar-closing {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 65px 0;
+    }
+
+    .closing-image {
+        aspect-ratio: 16 / 10;
+    }
+}

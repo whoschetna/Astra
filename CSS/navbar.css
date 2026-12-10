@@ -1,0 +1,80 @@
+/* =========================================
+   ASTRA — NAVIGATION
+========================================= */
+
+.site-header {
+    position: relative;
+    z-index: 100;
+    background-color: var(--midnight);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.1);
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-height: 88px;
+    padding: 0 5%;
+}
+
+.astra-brand {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    color: var(--moonlight);
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: 0.08em;
+}
+
+.astra-brand span {
+    margin-top: 7px;
+    color: var(--mist);
+    font-family: var(--font-label);
+    font-size: 0.48rem;
+    letter-spacing: 0.12em;
+}
+
+/* Supports both custom and Bootstrap navigation */
+.site-nav .nav-links,
+.site-nav .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav .nav-links a,
+.site-nav .nav-link {
+    position: relative;
+    display: inline-block;
+    padding: 10px 0;
+    color: var(--mist);
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+    transition: color 0.3s ease;
+}
+
+.site-nav .nav-links a:hover,
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active,
+.site-nav .nav-links a[aria-current="page"],
+.site-nav .nav-link[aria-current="page"] {
+    color: var(--moonlight);
+}
+
+.site-nav .nav-link.active::after,
+.site-nav .nav-links a[aria-current="page"]::after,
+.site-nav .nav-link[aria-current="page"]::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    background-color: var(--starlight);
+    content: "";
+}

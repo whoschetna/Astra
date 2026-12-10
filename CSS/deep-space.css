@@ -1,0 +1,1013 @@
+/* ========================================
+   DEEP SPACE — INTRODUCTION
+======================================== */
+
+.deep-intro {
+    padding: 90px 0 110px;
+}
+
+.deep-intro-heading {
+    max-width: 900px;
+    margin-bottom: 55px;
+}
+
+.deep-intro-heading h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    line-height: 1.05;
+    color: var(--moonlight);
+    margin: 25px 0;
+}
+
+.deep-intro-heading p {
+    max-width: 650px;
+    color: var(--mist);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.deep-hero-image {
+    margin: 0;
+    height: 580px;
+    overflow: hidden;
+}
+
+.deep-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.deep-hero-image:hover img {
+    transform: scale(1.035);
+}
+
+.deep-intro-bottom {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 70px;
+    margin-top: 45px;
+    align-items: start;
+}
+
+.deep-intro-note {
+    max-width: 260px;
+    color: var(--mist);
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    line-height: 1.5;
+}
+
+.deep-intro-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.deep-intro-facts div {
+    padding-top: 15px;
+    border-top: 1px solid rgba(232, 234, 242, 0.2);
+}
+
+.deep-intro-facts strong {
+    display: block;
+    margin-top: 12px;
+    color: var(--moonlight);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Deep Space responsive introduction */
+
+@media (max-width: 991px) {
+
+    .deep-intro-bottom {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .deep-intro {
+        padding: 65px 0 75px;
+    }
+
+    .deep-intro-heading {
+        margin-bottom: 35px;
+    }
+
+    .deep-intro-heading p {
+        font-size: 0.95rem;
+    }
+
+    .deep-hero-image {
+        height: 350px;
+    }
+
+    .deep-intro-facts {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+    }
+
+}
+
+/* ========================================
+   DEEP SPACE — GALAXIES
+======================================== */
+
+.deep-section {
+    padding: 100px 0;
+}
+
+.deep-section-heading {
+    max-width: 760px;
+    margin-bottom: 65px;
+}
+
+.deep-section-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.6rem, 5vw, 4.5rem);
+    color: var(--moonlight);
+    margin: 22px 0 15px;
+}
+
+.deep-section-heading p {
+    color: var(--mist);
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+.galaxy-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 65px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.galaxy-feature-reverse {
+    grid-template-columns: 0.85fr 1.15fr;
+}
+
+.galaxy-feature-reverse .galaxy-feature-image {
+    order: 2;
+}
+
+.galaxy-feature-reverse .galaxy-feature-story {
+    order: 1;
+}
+
+.galaxy-feature-image {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    margin: 0;
+}
+
+.galaxy-feature-image img,
+.galaxy-gallery-item .image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.galaxy-feature-image:hover img,
+.galaxy-gallery-item .image-frame:hover img {
+    transform: scale(1.035);
+}
+
+.galaxy-feature-story {
+    max-width: 540px;
+}
+
+.galaxy-feature-story h3,
+.galaxy-gallery-story h3 {
+    font-family: var(--font-heading);
+    color: var(--moonlight);
+    font-size: 2.4rem;
+    margin: 15px 0;
+}
+
+.galaxy-feature-story p,
+.galaxy-gallery-story p {
+    color: var(--mist);
+    line-height: 1.9;
+}
+
+.galaxy-details {
+    margin-top: 30px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.galaxy-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.12);
+    font-size: 0.85rem;
+}
+
+.galaxy-details span {
+    color: var(--mist);
+}
+
+.galaxy-details strong {
+    color: var(--moonlight);
+    font-weight: 500;
+    text-align: right;
+}
+
+.galaxy-gallery-heading {
+    max-width: 620px;
+    margin: 110px 0 40px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.galaxy-gallery-heading p {
+    color: var(--mist);
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.galaxy-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+.galaxy-gallery-item:nth-child(2) {
+    margin-top: 65px;
+}
+
+.galaxy-gallery-item .image-frame {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    margin: 0;
+}
+
+.galaxy-gallery-story {
+    padding-top: 25px;
+}
+
+.galaxy-gallery-story h3 {
+    font-size: 2rem;
+}
+
+.galaxy-type {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--starlight);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+}
+
+.galaxy-note {
+    max-width: 720px;
+    margin: 90px auto 0;
+    text-align: center;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+/* Galaxies responsive layout */
+
+@media (max-width: 991px) {
+
+    .galaxy-feature,
+    .galaxy-feature-reverse {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 75px;
+    }
+
+    .galaxy-feature-reverse .galaxy-feature-image,
+    .galaxy-feature-reverse .galaxy-feature-story {
+        order: initial;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .deep-section {
+        padding: 70px 0;
+    }
+
+    .deep-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .galaxy-feature-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .galaxy-feature-story h3 {
+        font-size: 2rem;
+    }
+
+    .galaxy-gallery {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .galaxy-gallery-item:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .galaxy-gallery-heading {
+        margin-top: 75px;
+    }
+
+    .galaxy-note {
+        margin-top: 60px;
+    }
+
+}
+
+/* ========================================
+   DEEP SPACE — NEBULAE
+======================================== */
+
+.nebula-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 65px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.nebula-feature-reverse {
+    grid-template-columns: 0.85fr 1.15fr;
+}
+
+.nebula-feature-reverse .nebula-feature-image {
+    order: 2;
+}
+
+.nebula-feature-reverse .nebula-feature-story {
+    order: 1;
+}
+
+.nebula-feature-image {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    margin: 0;
+}
+
+.nebula-feature-image img,
+.nebula-gallery-item .image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.nebula-feature-image:hover img,
+.nebula-gallery-item .image-frame:hover img {
+    transform: scale(1.035);
+}
+
+.nebula-feature-story {
+    max-width: 540px;
+}
+
+.nebula-feature-story h3,
+.nebula-gallery-story h3 {
+    font-family: var(--font-heading);
+    color: var(--moonlight);
+    font-size: 2.4rem;
+    margin: 15px 0;
+}
+
+.nebula-feature-story p,
+.nebula-gallery-story p {
+    color: var(--mist);
+    line-height: 1.9;
+}
+
+.nebula-details {
+    margin-top: 30px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.nebula-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.12);
+    font-size: 0.85rem;
+}
+
+.nebula-details span {
+    color: var(--mist);
+}
+
+.nebula-details strong {
+    color: var(--moonlight);
+    font-weight: 500;
+    text-align: right;
+}
+
+.nebula-gallery-heading {
+    max-width: 620px;
+    margin: 110px 0 40px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.nebula-gallery-heading p {
+    color: var(--mist);
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.nebula-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+.nebula-gallery-item:nth-child(2) {
+    margin-top: 65px;
+}
+
+.nebula-gallery-item .image-frame {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    margin: 0;
+}
+
+.nebula-gallery-story {
+    padding-top: 25px;
+}
+
+.nebula-gallery-story h3 {
+    font-size: 2rem;
+}
+
+.nebula-type {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--starlight);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+}
+
+.nebula-note {
+    max-width: 720px;
+    margin: 90px auto 0;
+    text-align: center;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+/* Nebulae responsive layout */
+
+@media (max-width: 991px) {
+
+    .nebula-feature,
+    .nebula-feature-reverse {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 75px;
+    }
+
+    .nebula-feature-reverse .nebula-feature-image,
+    .nebula-feature-reverse .nebula-feature-story {
+        order: initial;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .nebula-feature-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .nebula-feature-story h3 {
+        font-size: 2rem;
+    }
+
+    .nebula-gallery {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .nebula-gallery-item:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .nebula-gallery-heading {
+        margin-top: 75px;
+    }
+
+    .nebula-note {
+        margin-top: 60px;
+    }
+
+}
+
+/* ========================================
+   DEEP SPACE — BLACK HOLES
+======================================== */
+
+.black-hole-section {
+    position: relative;
+}
+
+.black-hole-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 65px;
+    align-items: center;
+    margin-bottom: 110px;
+}
+
+.black-hole-feature-reverse {
+    grid-template-columns: 0.85fr 1.15fr;
+}
+
+.black-hole-feature-reverse .black-hole-feature-image {
+    order: 2;
+}
+
+.black-hole-feature-reverse .black-hole-feature-story {
+    order: 1;
+}
+
+.black-hole-feature-image {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    margin: 0;
+}
+
+.black-hole-feature-image img,
+.accretion-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.black-hole-feature-image:hover img,
+.accretion-image:hover img {
+    transform: scale(1.035);
+}
+
+.black-hole-feature-story {
+    max-width: 540px;
+}
+
+.black-hole-feature-story h3,
+.accretion-story h3 {
+    font-family: var(--font-heading);
+    color: var(--moonlight);
+    font-size: 2.7rem;
+    margin: 15px 0;
+}
+
+.black-hole-feature-story p,
+.accretion-story p {
+    color: var(--mist);
+    line-height: 1.9;
+}
+
+.black-hole-details {
+    margin-top: 30px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.black-hole-details div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(232, 234, 242, 0.12);
+    font-size: 0.85rem;
+}
+
+.black-hole-details span {
+    color: var(--mist);
+}
+
+.black-hole-details strong {
+    color: var(--moonlight);
+    font-weight: 500;
+    text-align: right;
+}
+
+/* Accretion disk feature */
+
+.accretion-feature {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 65px;
+    align-items: center;
+    margin-top: 130px;
+    padding-top: 55px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+}
+
+.accretion-story {
+    max-width: 480px;
+}
+
+.accretion-story h3 {
+    font-size: 2.3rem;
+}
+
+.accretion-story p + p {
+    margin-top: 18px;
+}
+
+.accretion-label {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--starlight);
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+    line-height: 1.8;
+}
+
+.accretion-image {
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    margin: 0;
+}
+
+.black-hole-note {
+    max-width: 720px;
+    margin: 90px auto 0;
+    text-align: center;
+    color: var(--mist);
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+/* Black holes responsive layout */
+
+@media (max-width: 991px) {
+
+    .black-hole-feature,
+    .black-hole-feature-reverse,
+    .accretion-feature {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 75px;
+    }
+
+    .black-hole-feature-reverse .black-hole-feature-image,
+    .black-hole-feature-reverse .black-hole-feature-story {
+        order: initial;
+    }
+
+    .accretion-feature {
+        margin-top: 80px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .black-hole-feature-image,
+    .accretion-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .black-hole-feature-story h3 {
+        font-size: 2.2rem;
+    }
+
+    .accretion-story h3 {
+        font-size: 2rem;
+    }
+
+    .black-hole-note {
+        margin-top: 60px;
+    }
+
+}
+
+/* =========================================
+   DEEP SPACE — STAR CLUSTERS
+========================================= */
+
+.cluster-feature {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: center;
+    margin-top: 65px;
+}
+
+.cluster-feature-image {
+    height: 520px;
+}
+
+.cluster-feature-image img,
+.cluster-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cluster-feature-story {
+    max-width: 440px;
+}
+
+.cluster-type {
+    display: block;
+    color: var(--starlight);
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.cluster-feature-story h3,
+.cluster-card-story h3 {
+    font-family: "DM Serif Display", serif;
+    color: var(--moonlight);
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.cluster-designation {
+    display: block;
+    color: var(--mist);
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.cluster-feature-story p,
+.cluster-card-story p {
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.cluster-details {
+    display: flex;
+    gap: 45px;
+    border-top: 1px solid rgba(232, 234, 242, 0.15);
+    margin-top: 28px;
+    padding-top: 20px;
+}
+
+.cluster-details > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cluster-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    margin-top: 115px;
+}
+
+.cluster-card-image {
+    height: 310px;
+}
+
+.cluster-card-story {
+    padding: 28px 5px 0;
+}
+
+.cluster-card-story h3 {
+    font-size: 34px;
+}
+
+.cluster-card-story .cluster-details {
+    gap: 30px;
+}
+
+.cluster-note {
+    max-width: 760px;
+    margin: 120px auto 0;
+    padding-top: 30px;
+    border-top: 1px solid rgba(232, 234, 242, 0.18);
+    text-align: center;
+}
+
+.cluster-note p {
+    font-family: "DM Serif Display", serif;
+    font-size: 25px;
+    line-height: 1.6;
+    color: var(--moonlight);
+    margin-top: 18px;
+}
+
+/* Star clusters — responsive */
+
+@media (max-width: 991px) {
+    .cluster-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .cluster-feature-image {
+        height: 430px;
+    }
+
+    .cluster-feature-story {
+        max-width: 650px;
+    }
+
+    .cluster-pair {
+        gap: 30px;
+        margin-top: 80px;
+    }
+
+    .cluster-card-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 767px) {
+    .cluster-feature-image {
+        height: 300px;
+    }
+
+    .cluster-feature-story h3 {
+        font-size: 35px;
+    }
+
+    .cluster-pair {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        margin-top: 70px;
+    }
+
+    .cluster-card-image {
+        height: 280px;
+    }
+
+    .cluster-card-story {
+        padding-top: 22px;
+    }
+
+    .cluster-card-story h3 {
+        font-size: 32px;
+    }
+
+    .cluster-details {
+        gap: 30px;
+    }
+
+    .cluster-note {
+        margin-top: 80px;
+    }
+
+    .cluster-note p {
+        font-size: 21px;
+    }
+}
+
+/* =========================================
+   DEEP SPACE — CLOSING SECTION
+========================================= */
+
+.deep-closing {
+    padding: 110px 0;
+    background: linear-gradient(
+        180deg,
+        var(--midnight),
+        var(--deep-space)
+    );
+}
+
+.deep-closing-content {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.deep-closing-image {
+    height: 420px;
+    overflow: hidden;
+}
+
+.deep-closing-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.deep-closing-image:hover img {
+    transform: scale(1.035);
+}
+
+.deep-closing-story {
+    max-width: 440px;
+}
+
+.deep-closing-story h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 46px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--moonlight);
+    margin: 22px 0;
+}
+
+.deep-closing-story p {
+    color: var(--mist);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.deep-closing-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--starlight);
+    text-decoration: none;
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid rgba(217, 197, 143, 0.4);
+    padding-bottom: 9px;
+    transition: gap 0.3s ease;
+}
+
+.deep-closing-link:hover {
+    gap: 23px;
+    color: var(--moonlight);
+}
+
+/* Deep Space closing — responsive */
+
+@media (max-width: 991px) {
+    .deep-closing-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .deep-closing-image {
+        height: 380px;
+    }
+
+    .deep-closing-story {
+        max-width: 650px;
+    }
+}
+
+@media (max-width: 767px) {
+    .deep-closing {
+        padding: 75px 0;
+    }
+
+    .deep-closing-image {
+        height: 280px;
+    }
+
+    .deep-closing-story h2 {
+        font-size: 36px;
+    }
+}
+
+/* =========================================
+   DEEP SPACE — CONSISTENT PAGE GUTTERS
+========================================= */
+
+.deep-intro,
+.deep-section {
+    padding-left: max(20px, calc((100% - var(--page-width)) / 2));
+    padding-right: max(20px, calc((100% - var(--page-width)) / 2));
+}
+
+/* Prevent double spacing in the Star Clusters section */
+.deep-section > .container {
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+}
