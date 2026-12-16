@@ -19,11 +19,6 @@
     max-width: 800px;
 }
 
-.discoveries-intro-heading .constellation-kicker {
-    display: block;
-    margin-top: 35px;
-}
-
 .discoveries-intro-heading h1 {
     font-family: "DM Serif Display", serif;
     font-size: clamp(52px, 7vw, 86px);
@@ -102,6 +97,9 @@
     align-items: flex-start;
     gap: 40px;
     margin-top: 30px;
+    padding: 25px 0;
+    border-top: 1px solid rgba(232, 234, 242, 0.17);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.17);
 }
 
 .discoveries-intro-bottom p {
@@ -168,7 +166,7 @@
     align-items: center;
     gap: 20px;
     padding-bottom: 20px;
-    border-bottom: 1px solid rgba(232, 234, 242, 0.16);
+    border-bottom: 1px solid rgba(232, 234, 242, 0.13);
     margin-bottom: 55px;
 }
 

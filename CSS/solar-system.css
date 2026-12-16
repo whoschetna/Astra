@@ -30,13 +30,13 @@
 
 .solar-intro-heading h1 {
     max-width: 850px;
-    margin: 0;
+    margin: 20px 0 25px;
     letter-spacing: -0.045em;
 }
 
 .solar-intro-heading p {
     max-width: 510px;
-    margin: 0 0 8px auto;
+    margin: 0 0 8px;
     line-height: 1.9;
 }
 
